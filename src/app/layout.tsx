@@ -9,7 +9,7 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "Tricket",
-  description: "IPL Trivia Game",
+  description: "Guess The Player",
 };
 
 export default function RootLayout({

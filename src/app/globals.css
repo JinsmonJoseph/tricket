@@ -8,10 +8,15 @@ body {
 }
 
 body {
-  background: #efefef;
+  background: #ececec;
   color: #0f172a;
 }
 
 * {
   box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
