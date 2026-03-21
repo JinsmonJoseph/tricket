@@ -43,6 +43,7 @@ export default function SoloPlayPage() {
 
   useEffect(() => {
     startRound([]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -84,6 +85,7 @@ export default function SoloPlayPage() {
     setTimerMs(0);
     setTimerPaused(true);
     setRoundSummary(null);
+    setCluePack(null);
 
     const player = chooseRandomPlayer(existingUsedIds);
 
@@ -103,7 +105,10 @@ export default function SoloPlayPage() {
       });
 
       if (!res.ok) {
-        throw new Error("Failed to generate clues");
+        const errorData = await res.json().catch(() => null);
+        throw new Error(
+          errorData?.details || errorData?.error || "Failed to generate clues"
+        );
       }
 
       const data: CluePack = await res.json();
@@ -113,7 +118,11 @@ export default function SoloPlayPage() {
       setStatus("playing");
     } catch (error) {
       console.error(error);
-      alert("Could not generate clues for this round.");
+      alert(
+        error instanceof Error
+          ? error.message
+          : "Could not generate clues for this round."
+      );
       saveFinalScore(username || "Player", score);
       setStatus("game-over");
     }
@@ -177,7 +186,10 @@ export default function SoloPlayPage() {
     startRound([]);
   }
 
-  const currentClue = cluePack?.clues?.[clueIndex] || "Generating clue...";
+  const currentClue =
+    status === "loading"
+      ? "Generating clue..."
+      : cluePack?.clues?.[clueIndex] || "Generating clue...";
 
   return (
     <AppShell>
