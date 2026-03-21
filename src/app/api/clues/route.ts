@@ -35,9 +35,13 @@ Return ONLY valid JSON in exactly this format:
 Rules:
 - Generate exactly 10 clues.
 - Start with harder clues and gradually become easier.
-- Do not include the exact player name in any clue.
+- DO NOT include the exact player name in any clue.
 - Keep each clue short and natural.
 - Use IPL-relevant facts where possible.
+- Use less known ( But factually correct facts) possible.
+- If you have no access to the latest data , make sure to mention the available data ( Example "As of March 17 , 2026 This player plays for X Franchise Name")
+- Confirm the clues are factually correct. THIS IS VERY IMPORTANT !! 
+- Clues should be less opinion based and More Fact Based. ( Avoid stuff like " His IPL career was not succesful" but you can use opinions like "He is well known for his mystery spin bowling/ Game changing perfomance is 2014 final" etc.)
 
 PLAYER DETAILS:
 ${JSON.stringify(player, null, 2)}
