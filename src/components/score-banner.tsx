@@ -1,13 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { getHighestScoreForToday } from "@/lib/storage";
+import { getHighestScoreToday } from "@/lib/storage";
 
 export function ScoreBanner() {
   const [score, setScore] = useState<number | null>(null);
 
   useEffect(() => {
-    setScore(getHighestScoreForToday());
+    setScore(getHighestScoreToday());
   }, []);
 
   return (

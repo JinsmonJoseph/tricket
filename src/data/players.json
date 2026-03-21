@@ -1,0 +1,92 @@
+[
+    {
+      "id": "ms-dhoni",
+      "name": "MS Dhoni",
+      "aliases": ["MS Dhoni", "M S Dhoni", "Mahendra Singh Dhoni", "Dhoni"],
+      "teams": ["Chennai Super Kings", "Rising Pune Supergiant"],
+      "role": "Wicket-keeper batter",
+      "country": "India",
+      "matchCount": 250
+    },
+    {
+      "id": "virat-kohli",
+      "name": "Virat Kohli",
+      "aliases": ["Virat Kohli", "Virat", "Kohli"],
+      "teams": ["Royal Challengers Bangalore", "Royal Challengers Bengaluru"],
+      "role": "Batter",
+      "country": "India",
+      "matchCount": 250
+    },
+    {
+      "id": "rohit-sharma",
+      "name": "Rohit Sharma",
+      "aliases": ["Rohit Sharma", "Rohit", "Hitman"],
+      "teams": ["Mumbai Indians", "Deccan Chargers"],
+      "role": "Batter",
+      "country": "India",
+      "matchCount": 250
+    },
+    {
+      "id": "jasprit-bumrah",
+      "name": "Jasprit Bumrah",
+      "aliases": ["Jasprit Bumrah", "Bumrah", "Jassi"],
+      "teams": ["Mumbai Indians"],
+      "role": "Fast bowler",
+      "country": "India",
+      "matchCount": 130
+    },
+    {
+      "id": "ravindra-jadeja",
+      "name": "Ravindra Jadeja",
+      "aliases": ["Ravindra Jadeja", "Jadeja", "Sir Jadeja"],
+      "teams": ["Chennai Super Kings", "Rajasthan Royals", "Gujarat Lions", "Kochi Tuskers Kerala"],
+      "role": "All-rounder",
+      "country": "India",
+      "matchCount": 220
+    },
+    {
+      "id": "ab-de-villiers",
+      "name": "AB de Villiers",
+      "aliases": ["AB de Villiers", "ABD", "de Villiers"],
+      "teams": ["Delhi Daredevils", "Royal Challengers Bangalore", "Royal Challengers Bengaluru"],
+      "role": "Batter",
+      "country": "South Africa",
+      "matchCount": 180
+    },
+    {
+      "id": "suresh-raina",
+      "name": "Suresh Raina",
+      "aliases": ["Suresh Raina", "Raina"],
+      "teams": ["Chennai Super Kings", "Gujarat Lions"],
+      "role": "Batter",
+      "country": "India",
+      "matchCount": 200
+    },
+    {
+      "id": "sunil-narine",
+      "name": "Sunil Narine",
+      "aliases": ["Sunil Narine", "Narine", "Sunil"],
+      "teams": ["Kolkata Knight Riders"],
+      "role": "Spin bowler",
+      "country": "West Indies",
+      "matchCount": 170
+    },
+    {
+      "id": "andre-russell",
+      "name": "Andre Russell",
+      "aliases": ["Andre Russell", "Russell", "Dre Russ"],
+      "teams": ["Kolkata Knight Riders", "Delhi Daredevils"],
+      "role": "All-rounder",
+      "country": "West Indies",
+      "matchCount": 130
+    },
+    {
+      "id": "david-warner",
+      "name": "David Warner",
+      "aliases": ["David Warner", "Warner", "Dave Warner"],
+      "teams": ["Delhi Daredevils", "Delhi Capitals", "Sunrisers Hyderabad"],
+      "role": "Batter",
+      "country": "Australia",
+      "matchCount": 180
+    }
+  ]

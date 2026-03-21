@@ -1,9 +1,17 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import AppShell from "@/components/app-shell";
+import { getHighestScoreToday } from "@/lib/storage";
 
 export default function HomePage() {
-  const highestScore = null;
+  const [highestScore, setHighestScore] = useState<number | null>(null);
+
+  useEffect(() => {
+    setHighestScore(getHighestScoreToday());
+  }, []);
 
   return (
     <AppShell>
@@ -26,7 +34,7 @@ export default function HomePage() {
         <div className="mt-5 grid w-full max-w-[420px] grid-cols-1 gap-3 md:grid-cols-2">
           <Link
             href="/solo/start"
-            className="rounded-xl bg-[#1657B8] px-4 py-3.5 text-center text-white shadow-md transition hover:bg-[#124a9f] active:scale-[0.99]"
+            className="rounded-xl bg-[#1657B8] px-4 py-3.5 text-center text-white shadow-md transition hover:bg-[#124a9f]"
           >
             <div className="text-lg font-extrabold leading-tight sm:text-xl">
               Start Playing
