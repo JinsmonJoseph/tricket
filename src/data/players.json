@@ -1,92 +1,10305 @@
 [
-    {
-      "id": "ms-dhoni",
-      "name": "MS Dhoni",
-      "aliases": ["MS Dhoni", "M S Dhoni", "Mahendra Singh Dhoni", "Dhoni"],
-      "teams": ["Chennai Super Kings", "Rising Pune Supergiant"],
-      "role": "Wicket-keeper batter",
-      "country": "India",
-      "matchCount": 250
-    },
-    {
-      "id": "virat-kohli",
-      "name": "Virat Kohli",
-      "aliases": ["Virat Kohli", "Virat", "Kohli"],
-      "teams": ["Royal Challengers Bangalore", "Royal Challengers Bengaluru"],
-      "role": "Batter",
-      "country": "India",
-      "matchCount": 250
-    },
-    {
-      "id": "rohit-sharma",
-      "name": "Rohit Sharma",
-      "aliases": ["Rohit Sharma", "Rohit", "Hitman"],
-      "teams": ["Mumbai Indians", "Deccan Chargers"],
-      "role": "Batter",
-      "country": "India",
-      "matchCount": 250
-    },
-    {
-      "id": "jasprit-bumrah",
-      "name": "Jasprit Bumrah",
-      "aliases": ["Jasprit Bumrah", "Bumrah", "Jassi"],
-      "teams": ["Mumbai Indians"],
-      "role": "Fast bowler",
-      "country": "India",
-      "matchCount": 130
-    },
-    {
-      "id": "ravindra-jadeja",
-      "name": "Ravindra Jadeja",
-      "aliases": ["Ravindra Jadeja", "Jadeja", "Sir Jadeja"],
-      "teams": ["Chennai Super Kings", "Rajasthan Royals", "Gujarat Lions", "Kochi Tuskers Kerala"],
-      "role": "All-rounder",
-      "country": "India",
-      "matchCount": 220
-    },
-    {
-      "id": "ab-de-villiers",
-      "name": "AB de Villiers",
-      "aliases": ["AB de Villiers", "ABD", "de Villiers"],
-      "teams": ["Delhi Daredevils", "Royal Challengers Bangalore", "Royal Challengers Bengaluru"],
-      "role": "Batter",
-      "country": "South Africa",
-      "matchCount": 180
-    },
-    {
-      "id": "suresh-raina",
-      "name": "Suresh Raina",
-      "aliases": ["Suresh Raina", "Raina"],
-      "teams": ["Chennai Super Kings", "Gujarat Lions"],
-      "role": "Batter",
-      "country": "India",
-      "matchCount": 200
-    },
-    {
-      "id": "sunil-narine",
-      "name": "Sunil Narine",
-      "aliases": ["Sunil Narine", "Narine", "Sunil"],
-      "teams": ["Kolkata Knight Riders"],
-      "role": "Spin bowler",
-      "country": "West Indies",
-      "matchCount": 170
-    },
-    {
-      "id": "andre-russell",
-      "name": "Andre Russell",
-      "aliases": ["Andre Russell", "Russell", "Dre Russ"],
-      "teams": ["Kolkata Knight Riders", "Delhi Daredevils"],
-      "role": "All-rounder",
-      "country": "West Indies",
-      "matchCount": 130
-    },
-    {
-      "id": "david-warner",
-      "name": "David Warner",
-      "aliases": ["David Warner", "Warner", "Dave Warner"],
-      "teams": ["Delhi Daredevils", "Delhi Capitals", "Sunrisers Hyderabad"],
-      "role": "Batter",
-      "country": "Australia",
-      "matchCount": 180
-    }
-  ]
+  {
+    "id": "ms-dhoni",
+    "name": "MS Dhoni",
+    "aliases": [
+      "MS Dhoni",
+      "MS",
+      "Dhoni"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 277
+  },
+  {
+    "id": "rg-sharma",
+    "name": "RG Sharma",
+    "aliases": [
+      "RG Sharma",
+      "RG",
+      "Sharma"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 272
+  },
+  {
+    "id": "v-kohli",
+    "name": "V Kohli",
+    "aliases": [
+      "V Kohli",
+      "V",
+      "Kohli"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 266
+  },
+  {
+    "id": "kd-karthik",
+    "name": "KD Karthik",
+    "aliases": [
+      "KD Karthik",
+      "KD",
+      "Karthik"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Lions",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 257
+  },
+  {
+    "id": "ra-jadeja",
+    "name": "RA Jadeja",
+    "aliases": [
+      "RA Jadeja",
+      "RA",
+      "Jadeja"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Gujarat Lions",
+      "Kochi Tuskers Kerala",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 253
+  },
+  {
+    "id": "s-dhawan",
+    "name": "S Dhawan",
+    "aliases": [
+      "S Dhawan",
+      "S",
+      "Dhawan"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 222
+  },
+  {
+    "id": "r-ashwin",
+    "name": "R Ashwin",
+    "aliases": [
+      "R Ashwin",
+      "R",
+      "Ashwin"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Kings XI Punjab",
+      "Rajasthan Royals",
+      "Rising Pune Supergiants"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 219
+  },
+  {
+    "id": "rv-uthappa",
+    "name": "RV Uthappa",
+    "aliases": [
+      "RV Uthappa",
+      "RV",
+      "Uthappa"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Pune Warriors",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 205
+  },
+  {
+    "id": "at-rayudu",
+    "name": "AT Rayudu",
+    "aliases": [
+      "AT Rayudu",
+      "AT",
+      "Rayudu"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 204
+  },
+  {
+    "id": "sk-raina",
+    "name": "SK Raina",
+    "aliases": [
+      "SK Raina",
+      "SK",
+      "Raina"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Gujarat Lions"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2021"
+    ],
+    "matchCount": 204
+  },
+  {
+    "id": "am-rahane",
+    "name": "AM Rahane",
+    "aliases": [
+      "AM Rahane",
+      "AM",
+      "Rahane"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 198
+  },
+  {
+    "id": "pp-chawla",
+    "name": "PP Chawla",
+    "aliases": [
+      "PP Chawla",
+      "PP",
+      "Chawla"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 192
+  },
+  {
+    "id": "b-kumar",
+    "name": "B Kumar",
+    "aliases": [
+      "B Kumar",
+      "B",
+      "Kumar"
+    ],
+    "teams": [
+      "Pune Warriors",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 190
+  },
+  {
+    "id": "ka-pollard",
+    "name": "KA Pollard",
+    "aliases": [
+      "KA Pollard",
+      "KA",
+      "Pollard"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 189
+  },
+  {
+    "id": "sp-narine",
+    "name": "SP Narine",
+    "aliases": [
+      "SP Narine",
+      "SP",
+      "Narine"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 188
+  },
+  {
+    "id": "da-warner",
+    "name": "DA Warner",
+    "aliases": [
+      "DA Warner",
+      "DA",
+      "Warner"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 184
+  },
+  {
+    "id": "ab-de-villiers",
+    "name": "AB de Villiers",
+    "aliases": [
+      "AB de Villiers",
+      "AB",
+      "Villiers",
+      "AB Villiers"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 183
+  },
+  {
+    "id": "sv-samson",
+    "name": "SV Samson",
+    "aliases": [
+      "SV Samson",
+      "SV",
+      "Samson"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 176
+  },
+  {
+    "id": "ys-chahal",
+    "name": "YS Chahal",
+    "aliases": [
+      "YS Chahal",
+      "YS",
+      "Chahal"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 175
+  },
+  {
+    "id": "mk-pandey",
+    "name": "MK Pandey",
+    "aliases": [
+      "MK Pandey",
+      "MK",
+      "Pandey"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Pune Warriors",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 174
+  },
+  {
+    "id": "yk-pathan",
+    "name": "YK Pathan",
+    "aliases": [
+      "YK Pathan",
+      "YK",
+      "Pathan"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 174
+  },
+  {
+    "id": "wp-saha",
+    "name": "WP Saha",
+    "aliases": [
+      "WP Saha",
+      "WP",
+      "Saha"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Gujarat Titans",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 169
+  },
+  {
+    "id": "sa-yadav",
+    "name": "SA Yadav",
+    "aliases": [
+      "SA Yadav",
+      "SA",
+      "Yadav"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2012",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 166
+  },
+  {
+    "id": "ar-patel",
+    "name": "AR Patel",
+    "aliases": [
+      "AR Patel",
+      "AR",
+      "Patel"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 163
+  },
+  {
+    "id": "harbhajan-singh",
+    "name": "Harbhajan Singh",
+    "aliases": [
+      "Harbhajan Singh",
+      "Harbhajan",
+      "Singh"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2021"
+    ],
+    "matchCount": 163
+  },
+  {
+    "id": "a-mishra",
+    "name": "A Mishra",
+    "aliases": [
+      "A Mishra",
+      "A",
+      "Mishra"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Lucknow Super Giants",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 162
+  },
+  {
+    "id": "dj-bravo",
+    "name": "DJ Bravo",
+    "aliases": [
+      "DJ Bravo",
+      "DJ",
+      "Bravo"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Gujarat Lions",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 160
+  },
+  {
+    "id": "f-du-plessis",
+    "name": "F du Plessis",
+    "aliases": [
+      "F du Plessis",
+      "F",
+      "Plessis",
+      "F Plessis"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2012",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 154
+  },
+  {
+    "id": "g-gambhir",
+    "name": "G Gambhir",
+    "aliases": [
+      "G Gambhir",
+      "G",
+      "Gambhir"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 154
+  },
+  {
+    "id": "hh-pandya",
+    "name": "HH Pandya",
+    "aliases": [
+      "HH Pandya",
+      "HH",
+      "Pandya"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 152
+  },
+  {
+    "id": "ut-yadav",
+    "name": "UT Yadav",
+    "aliases": [
+      "UT Yadav",
+      "UT",
+      "Yadav"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Titans",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 148
+  },
+  {
+    "id": "kl-rahul",
+    "name": "KL Rahul",
+    "aliases": [
+      "KL Rahul",
+      "KL",
+      "Rahul"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Punjab Kings",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 146
+  },
+  {
+    "id": "jj-bumrah",
+    "name": "JJ Bumrah",
+    "aliases": [
+      "JJ Bumrah",
+      "JJ",
+      "Bumrah"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 145
+  },
+  {
+    "id": "sr-watson",
+    "name": "SR Watson",
+    "aliases": [
+      "SR Watson",
+      "SR",
+      "Watson"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "matchCount": 145
+  },
+  {
+    "id": "kh-pandya",
+    "name": "KH Pandya",
+    "aliases": [
+      "KH Pandya",
+      "KH",
+      "Pandya"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 142
+  },
+  {
+    "id": "ch-gayle",
+    "name": "CH Gayle",
+    "aliases": [
+      "CH Gayle",
+      "CH",
+      "Gayle"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Punjab Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 141
+  },
+  {
+    "id": "da-miller",
+    "name": "DA Miller",
+    "aliases": [
+      "DA Miller",
+      "DA",
+      "Miller"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 141
+  },
+  {
+    "id": "gj-maxwell",
+    "name": "GJ Maxwell",
+    "aliases": [
+      "GJ Maxwell",
+      "GJ",
+      "Maxwell"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 141
+  },
+  {
+    "id": "ad-russell",
+    "name": "AD Russell",
+    "aliases": [
+      "AD Russell",
+      "AD",
+      "Russell"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 139
+  },
+  {
+    "id": "pa-patel",
+    "name": "PA Patel",
+    "aliases": [
+      "PA Patel",
+      "PA",
+      "Patel"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Deccan Chargers",
+      "Kochi Tuskers Kerala",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 139
+  },
+  {
+    "id": "rashid-khan",
+    "name": "Rashid Khan",
+    "aliases": [
+      "Rashid Khan",
+      "Rashid",
+      "Khan"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 136
+  },
+  {
+    "id": "sandeep-sharma",
+    "name": "Sandeep Sharma",
+    "aliases": [
+      "Sandeep Sharma",
+      "Sandeep",
+      "Sharma"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Punjab Kings",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 136
+  },
+  {
+    "id": "ss-iyer",
+    "name": "SS Iyer",
+    "aliases": [
+      "SS Iyer",
+      "SS",
+      "Iyer"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 133
+  },
+  {
+    "id": "yuvraj-singh",
+    "name": "Yuvraj Singh",
+    "aliases": [
+      "Yuvraj Singh",
+      "Yuvraj",
+      "Singh"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Pune Warriors",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 132
+  },
+  {
+    "id": "ma-agarwal",
+    "name": "MA Agarwal",
+    "aliases": [
+      "MA Agarwal",
+      "MA",
+      "Agarwal"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Punjab Kings",
+      "Rising Pune Supergiant",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 130
+  },
+  {
+    "id": "dj-hooda",
+    "name": "DJ Hooda",
+    "aliases": [
+      "DJ Hooda",
+      "DJ",
+      "Hooda"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Punjab Kings",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 125
+  },
+  {
+    "id": "rr-pant",
+    "name": "RR Pant",
+    "aliases": [
+      "RR Pant",
+      "RR",
+      "Pant"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Lucknow Super Giants"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 125
+  },
+  {
+    "id": "sl-malinga",
+    "name": "SL Malinga",
+    "aliases": [
+      "SL Malinga",
+      "SL",
+      "Malinga"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2017",
+      "2019"
+    ],
+    "matchCount": 122
+  },
+  {
+    "id": "jc-buttler",
+    "name": "JC Buttler",
+    "aliases": [
+      "JC Buttler",
+      "JC",
+      "Buttler"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 121
+  },
+  {
+    "id": "mm-sharma",
+    "name": "MM Sharma",
+    "aliases": [
+      "MM Sharma",
+      "MM",
+      "Sharma"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Gujarat Titans",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 120
+  },
+  {
+    "id": "ishan-kishan",
+    "name": "Ishan Kishan",
+    "aliases": [
+      "Ishan Kishan",
+      "Ishan",
+      "Kishan"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 119
+  },
+  {
+    "id": "mohammed-shami",
+    "name": "Mohammed Shami",
+    "aliases": [
+      "Mohammed Shami",
+      "Mohammed",
+      "Shami"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Titans",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 119
+  },
+  {
+    "id": "p-kumar",
+    "name": "P Kumar",
+    "aliases": [
+      "P Kumar",
+      "P",
+      "Kumar"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 119
+  },
+  {
+    "id": "ta-boult",
+    "name": "TA Boult",
+    "aliases": [
+      "TA Boult",
+      "TA",
+      "Boult"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 119
+  },
+  {
+    "id": "hv-patel",
+    "name": "HV Patel",
+    "aliases": [
+      "HV Patel",
+      "HV",
+      "Patel"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Punjab Kings",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2012",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 118
+  },
+  {
+    "id": "n-rana",
+    "name": "N Rana",
+    "aliases": [
+      "N Rana",
+      "N",
+      "Rana"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 118
+  },
+  {
+    "id": "shubman-gill",
+    "name": "Shubman Gill",
+    "aliases": [
+      "Shubman Gill",
+      "Shubman",
+      "Gill"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 118
+  },
+  {
+    "id": "i-sharma",
+    "name": "I Sharma",
+    "aliases": [
+      "I Sharma",
+      "I",
+      "Sharma"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Capitals",
+      "Gujarat Titans",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Rising Pune Supergiants",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2019",
+      "2020",
+      "2021",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 117
+  },
+  {
+    "id": "q-de-kock",
+    "name": "Q de Kock",
+    "aliases": [
+      "Q de Kock",
+      "Q",
+      "Kock",
+      "Q Kock"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 115
+  },
+  {
+    "id": "nv-ojha",
+    "name": "NV Ojha",
+    "aliases": [
+      "NV Ojha",
+      "NV",
+      "Ojha"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 113
+  },
+  {
+    "id": "jd-unadkat",
+    "name": "JD Unadkat",
+    "aliases": [
+      "JD Unadkat",
+      "JD",
+      "Unadkat"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 112
+  },
+  {
+    "id": "mandeep-singh",
+    "name": "Mandeep Singh",
+    "aliases": [
+      "Mandeep Singh",
+      "Mandeep",
+      "Singh"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Punjab Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 111
+  },
+  {
+    "id": "mp-stoinis",
+    "name": "MP Stoinis",
+    "aliases": [
+      "MP Stoinis",
+      "MP",
+      "Stoinis"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Punjab Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 110
+  },
+  {
+    "id": "bb-mccullum",
+    "name": "BB McCullum",
+    "aliases": [
+      "BB McCullum",
+      "BB",
+      "McCullum"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Gujarat Lions",
+      "Kochi Tuskers Kerala",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 109
+  },
+  {
+    "id": "mohammed-siraj",
+    "name": "Mohammed Siraj",
+    "aliases": [
+      "Mohammed Siraj",
+      "Mohammed",
+      "Siraj"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 108
+  },
+  {
+    "id": "r-tewatia",
+    "name": "R Tewatia",
+    "aliases": [
+      "R Tewatia",
+      "R",
+      "Tewatia"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Gujarat Titans",
+      "Kings XI Punjab",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 108
+  },
+  {
+    "id": "m-vijay",
+    "name": "M Vijay",
+    "aliases": [
+      "M Vijay",
+      "M",
+      "Vijay"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "matchCount": 106
+  },
+  {
+    "id": "sn-thakur",
+    "name": "SN Thakur",
+    "aliases": [
+      "SN Thakur",
+      "SN",
+      "Thakur"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants",
+      "Rising Pune Supergiant"
+    ],
+    "seasons": [
+      "2015",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 105
+  },
+  {
+    "id": "r-vinay-kumar",
+    "name": "R Vinay Kumar",
+    "aliases": [
+      "R Vinay Kumar",
+      "R",
+      "Kumar",
+      "R Kumar"
+    ],
+    "teams": [
+      "Kochi Tuskers Kerala",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 104
+  },
+  {
+    "id": "v-sehwag",
+    "name": "V Sehwag",
+    "aliases": [
+      "V Sehwag",
+      "V",
+      "Sehwag"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 104
+  },
+  {
+    "id": "ik-pathan",
+    "name": "IK Pathan",
+    "aliases": [
+      "IK Pathan",
+      "IK",
+      "Pathan"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Lions",
+      "Kings XI Punjab",
+      "Rising Pune Supergiants",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 103
+  },
+  {
+    "id": "spd-smith",
+    "name": "SPD Smith",
+    "aliases": [
+      "SPD Smith",
+      "SPD",
+      "Smith"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Pune Warriors",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 103
+  },
+  {
+    "id": "ra-tripathi",
+    "name": "RA Tripathi",
+    "aliases": [
+      "RA Tripathi",
+      "RA",
+      "Tripathi"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 100
+  },
+  {
+    "id": "kuldeep-yadav",
+    "name": "Kuldeep Yadav",
+    "aliases": [
+      "Kuldeep Yadav",
+      "Kuldeep",
+      "Yadav"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 99
+  },
+  {
+    "id": "z-khan",
+    "name": "Z Khan",
+    "aliases": [
+      "Z Khan",
+      "Z",
+      "Khan"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 99
+  },
+  {
+    "id": "jh-kallis",
+    "name": "JH Kallis",
+    "aliases": [
+      "JH Kallis",
+      "JH",
+      "Kallis"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 98
+  },
+  {
+    "id": "mk-tiwary",
+    "name": "MK Tiwary",
+    "aliases": [
+      "MK Tiwary",
+      "MK",
+      "Tiwary"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Rising Pune Supergiant"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 98
+  },
+  {
+    "id": "dl-chahar",
+    "name": "DL Chahar",
+    "aliases": [
+      "DL Chahar",
+      "DL",
+      "Chahar"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 95
+  },
+  {
+    "id": "dw-steyn",
+    "name": "DW Steyn",
+    "aliases": [
+      "DW Steyn",
+      "DW",
+      "Steyn"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Gujarat Lions",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2019",
+      "2020"
+    ],
+    "matchCount": 95
+  },
+  {
+    "id": "km-jadhav",
+    "name": "KM Jadhav",
+    "aliases": [
+      "KM Jadhav",
+      "KM",
+      "Jadhav"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Kochi Tuskers Kerala",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2023"
+    ],
+    "matchCount": 95
+  },
+  {
+    "id": "r-bhatia",
+    "name": "R Bhatia",
+    "aliases": [
+      "R Bhatia",
+      "R",
+      "Bhatia"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 95
+  },
+  {
+    "id": "str-binny",
+    "name": "STR Binny",
+    "aliases": [
+      "STR Binny",
+      "STR",
+      "Binny"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 95
+  },
+  {
+    "id": "s-badrinath",
+    "name": "S Badrinath",
+    "aliases": [
+      "S Badrinath",
+      "S",
+      "Badrinath"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 94
+  },
+  {
+    "id": "aj-finch",
+    "name": "AJ Finch",
+    "aliases": [
+      "AJ Finch",
+      "AJ",
+      "Finch"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Lions",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Pune Warriors",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2020",
+      "2022"
+    ],
+    "matchCount": 92
+  },
+  {
+    "id": "ds-kulkarni",
+    "name": "DS Kulkarni",
+    "aliases": [
+      "DS Kulkarni",
+      "DS",
+      "Kulkarni"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 92
+  },
+  {
+    "id": "pp-ojha",
+    "name": "PP Ojha",
+    "aliases": [
+      "PP Ojha",
+      "PP",
+      "Ojha"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 92
+  },
+  {
+    "id": "ss-tiwary",
+    "name": "SS Tiwary",
+    "aliases": [
+      "SS Tiwary",
+      "SS",
+      "Tiwary"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Mumbai Indians",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2015",
+      "2016",
+      "2017",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 92
+  },
+  {
+    "id": "dr-smith",
+    "name": "DR Smith",
+    "aliases": [
+      "DR Smith",
+      "DR",
+      "Smith"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Deccan Chargers",
+      "Gujarat Lions",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 91
+  },
+  {
+    "id": "ja-morkel",
+    "name": "JA Morkel",
+    "aliases": [
+      "JA Morkel",
+      "JA",
+      "Morkel"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 90
+  },
+  {
+    "id": "kv-sharma",
+    "name": "KV Sharma",
+    "aliases": [
+      "KV Sharma",
+      "KV",
+      "Sharma"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2009",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 90
+  },
+  {
+    "id": "n-pooran",
+    "name": "N Pooran",
+    "aliases": [
+      "N Pooran",
+      "N",
+      "Pooran"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 90
+  },
+  {
+    "id": "r-dravid",
+    "name": "R Dravid",
+    "aliases": [
+      "R Dravid",
+      "R",
+      "Dravid"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 89
+  },
+  {
+    "id": "a-nehra",
+    "name": "A Nehra",
+    "aliases": [
+      "A Nehra",
+      "A",
+      "Nehra"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Mumbai Indians",
+      "Pune Warriors",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 88
+  },
+  {
+    "id": "so-hetmyer",
+    "name": "SO Hetmyer",
+    "aliases": [
+      "SO Hetmyer",
+      "SO",
+      "Hetmyer"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 86
+  },
+  {
+    "id": "k-rabada",
+    "name": "K Rabada",
+    "aliases": [
+      "K Rabada",
+      "K",
+      "Rabada"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Gujarat Titans",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2017",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 84
+  },
+  {
+    "id": "kk-nair",
+    "name": "KK Nair",
+    "aliases": [
+      "KK Nair",
+      "KK",
+      "Nair"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2022",
+      "2025"
+    ],
+    "matchCount": 84
+  },
+  {
+    "id": "arshdeep-singh",
+    "name": "Arshdeep Singh",
+    "aliases": [
+      "Arshdeep Singh",
+      "Arshdeep",
+      "Singh"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 83
+  },
+  {
+    "id": "cv-varun",
+    "name": "CV Varun",
+    "aliases": [
+      "CV Varun",
+      "CV",
+      "Varun"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 83
+  },
+  {
+    "id": "ejg-morgan",
+    "name": "EJG Morgan",
+    "aliases": [
+      "EJG Morgan",
+      "EJG",
+      "Morgan"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2013",
+      "2015",
+      "2016",
+      "2017",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 83
+  },
+  {
+    "id": "jp-duminy",
+    "name": "JP Duminy",
+    "aliases": [
+      "JP Duminy",
+      "JP",
+      "Duminy"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Daredevils",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2014",
+      "2015",
+      "2016",
+      "2018"
+    ],
+    "matchCount": 83
+  },
+  {
+    "id": "r-parag",
+    "name": "R Parag",
+    "aliases": [
+      "R Parag",
+      "R",
+      "Parag"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 83
+  },
+  {
+    "id": "rp-singh",
+    "name": "RP Singh",
+    "aliases": [
+      "RP Singh",
+      "RP",
+      "Singh"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kochi Tuskers Kerala",
+      "Mumbai Indians",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2016"
+    ],
+    "matchCount": 82
+  },
+  {
+    "id": "ch-morris",
+    "name": "CH Morris",
+    "aliases": [
+      "CH Morris",
+      "CH",
+      "Morris"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2013",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 81
+  },
+  {
+    "id": "ac-gilchrist",
+    "name": "AC Gilchrist",
+    "aliases": [
+      "AC Gilchrist",
+      "AC",
+      "Gilchrist"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 80
+  },
+  {
+    "id": "dpmd-jayawardene",
+    "name": "DPMD Jayawardene",
+    "aliases": [
+      "DPMD Jayawardene",
+      "DPMD",
+      "Jayawardene"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Kochi Tuskers Kerala"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 80
+  },
+  {
+    "id": "ks-williamson",
+    "name": "KS Williamson",
+    "aliases": [
+      "KS Williamson",
+      "KS",
+      "Williamson"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 79
+  },
+  {
+    "id": "pp-shaw",
+    "name": "PP Shaw",
+    "aliases": [
+      "PP Shaw",
+      "PP",
+      "Shaw"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 79
+  },
+  {
+    "id": "rd-chahar",
+    "name": "RD Chahar",
+    "aliases": [
+      "RD Chahar",
+      "RD",
+      "Chahar"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Rising Pune Supergiant",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 79
+  },
+  {
+    "id": "s-dube",
+    "name": "S Dube",
+    "aliases": [
+      "S Dube",
+      "S",
+      "Dube"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 79
+  },
+  {
+    "id": "ab-dinda",
+    "name": "AB Dinda",
+    "aliases": [
+      "AB Dinda",
+      "AB",
+      "Dinda"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Pune Warriors",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 78
+  },
+  {
+    "id": "sr-tendulkar",
+    "name": "SR Tendulkar",
+    "aliases": [
+      "SR Tendulkar",
+      "SR",
+      "Tendulkar"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 78
+  },
+  {
+    "id": "v-shankar",
+    "name": "V Shankar",
+    "aliases": [
+      "V Shankar",
+      "V",
+      "Shankar"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Gujarat Titans",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2014",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 78
+  },
+  {
+    "id": "abhishek-sharma",
+    "name": "Abhishek Sharma",
+    "aliases": [
+      "Abhishek Sharma",
+      "Abhishek",
+      "Sharma"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 77
+  },
+  {
+    "id": "ravi-bishnoi",
+    "name": "Ravi Bishnoi",
+    "aliases": [
+      "Ravi Bishnoi",
+      "Ravi",
+      "Bishnoi"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 77
+  },
+  {
+    "id": "sk-trivedi",
+    "name": "SK Trivedi",
+    "aliases": [
+      "SK Trivedi",
+      "SK",
+      "Trivedi"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 76
+  },
+  {
+    "id": "avesh-khan",
+    "name": "Avesh Khan",
+    "aliases": [
+      "Avesh Khan",
+      "Avesh",
+      "Khan"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Lucknow Super Giants",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 75
+  },
+  {
+    "id": "d-padikkal",
+    "name": "D Padikkal",
+    "aliases": [
+      "D Padikkal",
+      "D",
+      "Padikkal"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 74
+  },
+  {
+    "id": "l-balaji",
+    "name": "L Balaji",
+    "aliases": [
+      "L Balaji",
+      "L",
+      "Balaji"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 73
+  },
+  {
+    "id": "mm-ali",
+    "name": "MM Ali",
+    "aliases": [
+      "MM Ali",
+      "MM",
+      "Ali"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 73
+  },
+  {
+    "id": "pj-cummins",
+    "name": "PJ Cummins",
+    "aliases": [
+      "PJ Cummins",
+      "PJ",
+      "Cummins"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2017",
+      "2020",
+      "2021",
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 72
+  },
+  {
+    "id": "s-nadeem",
+    "name": "S Nadeem",
+    "aliases": [
+      "S Nadeem",
+      "S",
+      "Nadeem"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 72
+  },
+  {
+    "id": "kc-sangakkara",
+    "name": "KC Sangakkara",
+    "aliases": [
+      "KC Sangakkara",
+      "KC",
+      "Sangakkara"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kings XI Punjab",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 71
+  },
+  {
+    "id": "kk-ahmed",
+    "name": "KK Ahmed",
+    "aliases": [
+      "KK Ahmed",
+      "KK",
+      "Ahmed"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 71
+  },
+  {
+    "id": "rd-gaikwad",
+    "name": "RD Gaikwad",
+    "aliases": [
+      "RD Gaikwad",
+      "RD",
+      "Gaikwad"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 71
+  },
+  {
+    "id": "se-marsh",
+    "name": "SE Marsh",
+    "aliases": [
+      "SE Marsh",
+      "SE",
+      "Marsh"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 71
+  },
+  {
+    "id": "shakib-al-hasan",
+    "name": "Shakib Al Hasan",
+    "aliases": [
+      "Shakib Al Hasan",
+      "Shakib",
+      "Hasan",
+      "Shakib Hasan"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2021"
+    ],
+    "matchCount": 71
+  },
+  {
+    "id": "m-morkel",
+    "name": "M Morkel",
+    "aliases": [
+      "M Morkel",
+      "M",
+      "Morkel"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 70
+  },
+  {
+    "id": "bj-hodge",
+    "name": "BJ Hodge",
+    "aliases": [
+      "BJ Hodge",
+      "BJ",
+      "Hodge"
+    ],
+    "teams": [
+      "Kochi Tuskers Kerala",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 66
+  },
+  {
+    "id": "m-muralitharan",
+    "name": "M Muralitharan",
+    "aliases": [
+      "M Muralitharan",
+      "M",
+      "Muralitharan"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kochi Tuskers Kerala",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 66
+  },
+  {
+    "id": "m-prasidh-krishna",
+    "name": "M Prasidh Krishna",
+    "aliases": [
+      "M Prasidh Krishna",
+      "M",
+      "Krishna",
+      "M Krishna"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2025"
+    ],
+    "matchCount": 66
+  },
+  {
+    "id": "washington-sundar",
+    "name": "Washington Sundar",
+    "aliases": [
+      "Washington Sundar",
+      "Washington",
+      "Sundar"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Rising Pune Supergiant",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 66
+  },
+  {
+    "id": "ybk-jaiswal",
+    "name": "YBK Jaiswal",
+    "aliases": [
+      "YBK Jaiswal",
+      "YBK",
+      "Jaiswal"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 66
+  },
+  {
+    "id": "y-venugopal-rao",
+    "name": "Y Venugopal Rao",
+    "aliases": [
+      "Y Venugopal Rao",
+      "Y",
+      "Rao",
+      "Y Rao"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Daredevils",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 65
+  },
+  {
+    "id": "dj-hussey",
+    "name": "DJ Hussey",
+    "aliases": [
+      "DJ Hussey",
+      "DJ",
+      "Hussey"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 64
+  },
+  {
+    "id": "sm-curran",
+    "name": "SM Curran",
+    "aliases": [
+      "SM Curran",
+      "SM",
+      "Curran"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 64
+  },
+  {
+    "id": "t-natarajan",
+    "name": "T Natarajan",
+    "aliases": [
+      "T Natarajan",
+      "T",
+      "Natarajan"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kings XI Punjab",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 64
+  },
+  {
+    "id": "abdul-samad",
+    "name": "Abdul Samad",
+    "aliases": [
+      "Abdul Samad",
+      "Abdul",
+      "Samad"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 63
+  },
+  {
+    "id": "mm-patel",
+    "name": "MM Patel",
+    "aliases": [
+      "MM Patel",
+      "MM",
+      "Patel"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2017"
+    ],
+    "matchCount": 63
+  },
+  {
+    "id": "mc-henriques",
+    "name": "MC Henriques",
+    "aliases": [
+      "MC Henriques",
+      "MC",
+      "Henriques"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Punjab Kings",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2021"
+    ],
+    "matchCount": 62
+  },
+  {
+    "id": "vr-iyer",
+    "name": "VR Iyer",
+    "aliases": [
+      "VR Iyer",
+      "VR",
+      "Iyer"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 61
+  },
+  {
+    "id": "am-nayar",
+    "name": "AM Nayar",
+    "aliases": [
+      "AM Nayar",
+      "AM",
+      "Nayar"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Pune Warriors",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 60
+  },
+  {
+    "id": "jp-faulkner",
+    "name": "JP Faulkner",
+    "aliases": [
+      "JP Faulkner",
+      "JP",
+      "Faulkner"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Kings XI Punjab",
+      "Pune Warriors",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 60
+  },
+  {
+    "id": "mustafizur-rahman",
+    "name": "Mustafizur Rahman",
+    "aliases": [
+      "Mustafizur Rahman",
+      "Mustafizur",
+      "Rahman"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 60
+  },
+  {
+    "id": "imran-tahir",
+    "name": "Imran Tahir",
+    "aliases": [
+      "Imran Tahir",
+      "Imran",
+      "Tahir"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Rising Pune Supergiant"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 59
+  },
+  {
+    "id": "mek-hussey",
+    "name": "MEK Hussey",
+    "aliases": [
+      "MEK Hussey",
+      "MEK",
+      "Hussey"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 59
+  },
+  {
+    "id": "sb-jakati",
+    "name": "SB Jakati",
+    "aliases": [
+      "SB Jakati",
+      "SB",
+      "Jakati"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Gujarat Lions",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2014",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 59
+  },
+  {
+    "id": "sc-ganguly",
+    "name": "SC Ganguly",
+    "aliases": [
+      "SC Ganguly",
+      "SC",
+      "Ganguly"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 59
+  },
+  {
+    "id": "rk-singh",
+    "name": "RK Singh",
+    "aliases": [
+      "RK Singh",
+      "RK",
+      "Singh"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 58
+  },
+  {
+    "id": "shahbaz-ahmed",
+    "name": "Shahbaz Ahmed",
+    "aliases": [
+      "Shahbaz Ahmed",
+      "Shahbaz",
+      "Ahmed"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 58
+  },
+  {
+    "id": "ak-markram",
+    "name": "AK Markram",
+    "aliases": [
+      "AK Markram",
+      "AK",
+      "Markram"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 57
+  },
+  {
+    "id": "a-badoni",
+    "name": "A Badoni",
+    "aliases": [
+      "A Badoni",
+      "A",
+      "Badoni"
+    ],
+    "teams": [
+      "Lucknow Super Giants"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 56
+  },
+  {
+    "id": "m-kartik",
+    "name": "M Kartik",
+    "aliases": [
+      "M Kartik",
+      "M",
+      "Kartik"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Pune Warriors",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 56
+  },
+  {
+    "id": "m-vohra",
+    "name": "M Vohra",
+    "aliases": [
+      "M Vohra",
+      "M",
+      "Vohra"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 56
+  },
+  {
+    "id": "mj-mcclenaghan",
+    "name": "MJ McClenaghan",
+    "aliases": [
+      "MJ McClenaghan",
+      "MJ",
+      "McClenaghan"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 56
+  },
+  {
+    "id": "jm-sharma",
+    "name": "JM Sharma",
+    "aliases": [
+      "JM Sharma",
+      "JM",
+      "Sharma"
+    ],
+    "teams": [
+      "Punjab Kings",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 55
+  },
+  {
+    "id": "lrpl-taylor",
+    "name": "LRPL Taylor",
+    "aliases": [
+      "LRPL Taylor",
+      "LRPL",
+      "Taylor"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Pune Warriors",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 55
+  },
+  {
+    "id": "m-manhas",
+    "name": "M Manhas",
+    "aliases": [
+      "M Manhas",
+      "M",
+      "Manhas"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 55
+  },
+  {
+    "id": "m-shahrukh-khan",
+    "name": "M Shahrukh Khan",
+    "aliases": [
+      "M Shahrukh Khan",
+      "M",
+      "Khan",
+      "M Khan"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 55
+  },
+  {
+    "id": "mr-marsh",
+    "name": "MR Marsh",
+    "aliases": [
+      "MR Marsh",
+      "MR",
+      "Marsh"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Capitals",
+      "Lucknow Super Giants",
+      "Pune Warriors",
+      "Rising Pune Supergiants",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2013",
+      "2016",
+      "2020",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 55
+  },
+  {
+    "id": "s-kaul",
+    "name": "S Kaul",
+    "aliases": [
+      "S Kaul",
+      "S",
+      "Kaul"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 55
+  },
+  {
+    "id": "sk-warne",
+    "name": "SK Warne",
+    "aliases": [
+      "SK Warne",
+      "SK",
+      "Warne"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 55
+  },
+  {
+    "id": "mg-johnson",
+    "name": "MG Johnson",
+    "aliases": [
+      "MG Johnson",
+      "MG",
+      "Johnson"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 54
+  },
+  {
+    "id": "tg-southee",
+    "name": "TG Southee",
+    "aliases": [
+      "TG Southee",
+      "TG",
+      "Southee"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2011",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 54
+  },
+  {
+    "id": "tilak-varma",
+    "name": "Tilak Varma",
+    "aliases": [
+      "Tilak Varma",
+      "Tilak",
+      "Varma"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 54
+  },
+  {
+    "id": "jc-archer",
+    "name": "JC Archer",
+    "aliases": [
+      "JC Archer",
+      "JC",
+      "Archer"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 52
+  },
+  {
+    "id": "jm-bairstow",
+    "name": "JM Bairstow",
+    "aliases": [
+      "JM Bairstow",
+      "JM",
+      "Bairstow"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 52
+  },
+  {
+    "id": "ma-starc",
+    "name": "MA Starc",
+    "aliases": [
+      "MA Starc",
+      "MA",
+      "Starc"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 52
+  },
+  {
+    "id": "p-simran-singh",
+    "name": "P Simran Singh",
+    "aliases": [
+      "P Simran Singh",
+      "P",
+      "Singh",
+      "P Singh"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 52
+  },
+  {
+    "id": "s-gopal",
+    "name": "S Gopal",
+    "aliases": [
+      "S Gopal",
+      "S",
+      "Gopal"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2024"
+    ],
+    "matchCount": 52
+  },
+  {
+    "id": "vr-aaron",
+    "name": "VR Aaron",
+    "aliases": [
+      "VR Aaron",
+      "VR",
+      "Aaron"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Titans",
+      "Kings XI Punjab",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2019",
+      "2020",
+      "2022"
+    ],
+    "matchCount": 52
+  },
+  {
+    "id": "tm-dilshan",
+    "name": "TM Dilshan",
+    "aliases": [
+      "TM Dilshan",
+      "TM",
+      "Dilshan"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 51
+  },
+  {
+    "id": "p-negi",
+    "name": "P Negi",
+    "aliases": [
+      "P Negi",
+      "P",
+      "Negi"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 50
+  },
+  {
+    "id": "sn-khan",
+    "name": "SN Khan",
+    "aliases": [
+      "SN Khan",
+      "SN",
+      "Khan"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kings XI Punjab",
+      "Punjab Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 50
+  },
+  {
+    "id": "th-david",
+    "name": "TH David",
+    "aliases": [
+      "TH David",
+      "TH",
+      "David"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 50
+  },
+  {
+    "id": "ad-mathews",
+    "name": "AD Mathews",
+    "aliases": [
+      "AD Mathews",
+      "AD",
+      "Mathews"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2012",
+      "2013",
+      "2015",
+      "2017"
+    ],
+    "matchCount": 49
+  },
+  {
+    "id": "dt-christian",
+    "name": "DT Christian",
+    "aliases": [
+      "DT Christian",
+      "DT",
+      "Christian"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Daredevils",
+      "Rising Pune Supergiant",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2017",
+      "2018",
+      "2021"
+    ],
+    "matchCount": 49
+  },
+  {
+    "id": "h-klaasen",
+    "name": "H Klaasen",
+    "aliases": [
+      "H Klaasen",
+      "H",
+      "Klaasen"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 49
+  },
+  {
+    "id": "harpreet-brar",
+    "name": "Harpreet Brar",
+    "aliases": [
+      "Harpreet Brar",
+      "Harpreet",
+      "Brar"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 49
+  },
+  {
+    "id": "iqbal-abdulla",
+    "name": "Iqbal Abdulla",
+    "aliases": [
+      "Iqbal Abdulla",
+      "Iqbal",
+      "Abdulla"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 49
+  },
+  {
+    "id": "lh-ferguson",
+    "name": "LH Ferguson",
+    "aliases": [
+      "LH Ferguson",
+      "LH",
+      "Ferguson"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Kolkata Knight Riders",
+      "Punjab Kings",
+      "Rising Pune Supergiant",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2017",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 49
+  },
+  {
+    "id": "ls-livingstone",
+    "name": "LS Livingstone",
+    "aliases": [
+      "LS Livingstone",
+      "LS",
+      "Livingstone"
+    ],
+    "teams": [
+      "Punjab Kings",
+      "Rajasthan Royals",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2019",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 49
+  },
+  {
+    "id": "a-nortje",
+    "name": "A Nortje",
+    "aliases": [
+      "A Nortje",
+      "A",
+      "Nortje"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 48
+  },
+  {
+    "id": "cl-white",
+    "name": "CL White",
+    "aliases": [
+      "CL White",
+      "CL",
+      "White"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 47
+  },
+  {
+    "id": "lr-shukla",
+    "name": "LR Shukla",
+    "aliases": [
+      "LR Shukla",
+      "LR",
+      "Shukla"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 47
+  },
+  {
+    "id": "jo-holder",
+    "name": "JO Holder",
+    "aliases": [
+      "JO Holder",
+      "JO",
+      "Holder"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2016",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 46
+  },
+  {
+    "id": "tu-deshpande",
+    "name": "TU Deshpande",
+    "aliases": [
+      "TU Deshpande",
+      "TU",
+      "Deshpande"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2020",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 46
+  },
+  {
+    "id": "ba-stokes",
+    "name": "BA Stokes",
+    "aliases": [
+      "BA Stokes",
+      "BA",
+      "Stokes"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2023"
+    ],
+    "matchCount": 45
+  },
+  {
+    "id": "m-ashwin",
+    "name": "M Ashwin",
+    "aliases": [
+      "M Ashwin",
+      "M",
+      "Ashwin"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Rajasthan Royals",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2016",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 44
+  },
+  {
+    "id": "ms-gony",
+    "name": "MS Gony",
+    "aliases": [
+      "MS Gony",
+      "MS",
+      "Gony"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Deccan Chargers",
+      "Gujarat Lions",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2017"
+    ],
+    "matchCount": 44
+  },
+  {
+    "id": "r-sharma",
+    "name": "R Sharma",
+    "aliases": [
+      "R Sharma",
+      "R",
+      "Sharma"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Daredevils",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 44
+  },
+  {
+    "id": "s-sreesanth",
+    "name": "S Sreesanth",
+    "aliases": [
+      "S Sreesanth",
+      "S",
+      "Sreesanth"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kochi Tuskers Kerala",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2013"
+    ],
+    "matchCount": 44
+  },
+  {
+    "id": "tl-suman",
+    "name": "TL Suman",
+    "aliases": [
+      "TL Suman",
+      "TL",
+      "Suman"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Mumbai Indians",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 43
+  },
+  {
+    "id": "yash-dayal",
+    "name": "Yash Dayal",
+    "aliases": [
+      "Yash Dayal",
+      "Yash",
+      "Dayal"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 43
+  },
+  {
+    "id": "a-kumble",
+    "name": "A Kumble",
+    "aliases": [
+      "A Kumble",
+      "A",
+      "Kumble"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "matchCount": 42
+  },
+  {
+    "id": "ab-agarkar",
+    "name": "AB Agarkar",
+    "aliases": [
+      "AB Agarkar",
+      "AB",
+      "Agarkar"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 42
+  },
+  {
+    "id": "ca-lynn",
+    "name": "CA Lynn",
+    "aliases": [
+      "CA Lynn",
+      "CA",
+      "Lynn"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2012",
+      "2014",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2021"
+    ],
+    "matchCount": 42
+  },
+  {
+    "id": "pj-sangwan",
+    "name": "PJ Sangwan",
+    "aliases": [
+      "PJ Sangwan",
+      "PJ",
+      "Sangwan"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Lions",
+      "Gujarat Titans",
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2012",
+      "2013",
+      "2016",
+      "2017",
+      "2018",
+      "2022"
+    ],
+    "matchCount": 42
+  },
+  {
+    "id": "rm-patidar",
+    "name": "RM Patidar",
+    "aliases": [
+      "RM Patidar",
+      "RM",
+      "Patidar"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 42
+  },
+  {
+    "id": "shashank-singh",
+    "name": "Shashank Singh",
+    "aliases": [
+      "Shashank Singh",
+      "Shashank",
+      "Singh"
+    ],
+    "teams": [
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 42
+  },
+  {
+    "id": "dhruv-jurel",
+    "name": "Dhruv Jurel",
+    "aliases": [
+      "Dhruv Jurel",
+      "Dhruv",
+      "Jurel"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 41
+  },
+  {
+    "id": "gurkeerat-singh",
+    "name": "Gurkeerat Singh",
+    "aliases": [
+      "Gurkeerat Singh",
+      "Gurkeerat",
+      "Singh"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2015",
+      "2016",
+      "2017",
+      "2019",
+      "2020"
+    ],
+    "matchCount": 41
+  },
+  {
+    "id": "b-sai-sudharsan",
+    "name": "B Sai Sudharsan",
+    "aliases": [
+      "B Sai Sudharsan",
+      "B",
+      "Sudharsan",
+      "B Sudharsan"
+    ],
+    "teams": [
+      "Gujarat Titans"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 40
+  },
+  {
+    "id": "gj-bailey",
+    "name": "GJ Bailey",
+    "aliases": [
+      "GJ Bailey",
+      "GJ",
+      "Bailey"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Rising Pune Supergiants"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2014",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 40
+  },
+  {
+    "id": "mk-lomror",
+    "name": "MK Lomror",
+    "aliases": [
+      "MK Lomror",
+      "MK",
+      "Lomror"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 40
+  },
+  {
+    "id": "a-symonds",
+    "name": "A Symonds",
+    "aliases": [
+      "A Symonds",
+      "A",
+      "Symonds"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 39
+  },
+  {
+    "id": "jr-hazlewood",
+    "name": "JR Hazlewood",
+    "aliases": [
+      "JR Hazlewood",
+      "JR",
+      "Hazlewood"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 39
+  },
+  {
+    "id": "ms-bisla",
+    "name": "MS Bisla",
+    "aliases": [
+      "MS Bisla",
+      "MS",
+      "Bisla"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 39
+  },
+  {
+    "id": "nm-coulter-nile",
+    "name": "NM Coulter-Nile",
+    "aliases": [
+      "NM Coulter-Nile",
+      "NM",
+      "Coulter-Nile"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 39
+  },
+  {
+    "id": "r-dhawan",
+    "name": "R Dhawan",
+    "aliases": [
+      "R Dhawan",
+      "R",
+      "Dhawan"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 39
+  },
+  {
+    "id": "b-lee",
+    "name": "B Lee",
+    "aliases": [
+      "B Lee",
+      "B",
+      "Lee"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 38
+  },
+  {
+    "id": "m-theekshana",
+    "name": "M Theekshana",
+    "aliases": [
+      "M Theekshana",
+      "M",
+      "Theekshana"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 38
+  },
+  {
+    "id": "s-aravind",
+    "name": "S Aravind",
+    "aliases": [
+      "S Aravind",
+      "S",
+      "Aravind"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 38
+  },
+  {
+    "id": "tm-head",
+    "name": "TM Head",
+    "aliases": [
+      "TM Head",
+      "TM",
+      "Head"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 38
+  },
+  {
+    "id": "m-markande",
+    "name": "M Markande",
+    "aliases": [
+      "M Markande",
+      "M",
+      "Markande"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 37
+  },
+  {
+    "id": "n-wadhera",
+    "name": "N Wadhera",
+    "aliases": [
+      "N Wadhera",
+      "N",
+      "Wadhera"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 37
+  },
+  {
+    "id": "nltc-perera",
+    "name": "NLTC Perera",
+    "aliases": [
+      "NLTC Perera",
+      "NLTC",
+      "Perera"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Kochi Tuskers Kerala",
+      "Mumbai Indians",
+      "Rising Pune Supergiants",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 37
+  },
+  {
+    "id": "noor-ahmad",
+    "name": "Noor Ahmad",
+    "aliases": [
+      "Noor Ahmad",
+      "Noor",
+      "Ahmad"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Gujarat Titans"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 37
+  },
+  {
+    "id": "pwh-de-silva",
+    "name": "PWH de Silva",
+    "aliases": [
+      "PWH de Silva",
+      "PWH",
+      "Silva",
+      "PWH Silva"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 37
+  },
+  {
+    "id": "rj-harris",
+    "name": "RJ Harris",
+    "aliases": [
+      "RJ Harris",
+      "RJ",
+      "Harris"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 37
+  },
+  {
+    "id": "hh-gibbs",
+    "name": "HH Gibbs",
+    "aliases": [
+      "HH Gibbs",
+      "HH",
+      "Gibbs"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2012"
+    ],
+    "matchCount": 36
+  },
+  {
+    "id": "k-gowtham",
+    "name": "K Gowtham",
+    "aliases": [
+      "K Gowtham",
+      "K",
+      "Gowtham"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 36
+  },
+  {
+    "id": "kp-pietersen",
+    "name": "KP Pietersen",
+    "aliases": [
+      "KP Pietersen",
+      "KP",
+      "Pietersen"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2012",
+      "2014",
+      "2016"
+    ],
+    "matchCount": 36
+  },
+  {
+    "id": "m-jansen",
+    "name": "M Jansen",
+    "aliases": [
+      "M Jansen",
+      "M",
+      "Jansen"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 36
+  },
+  {
+    "id": "ap-tare",
+    "name": "AP Tare",
+    "aliases": [
+      "AP Tare",
+      "AP",
+      "Tare"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 35
+  },
+  {
+    "id": "cj-jordan",
+    "name": "CJ Jordan",
+    "aliases": [
+      "CJ Jordan",
+      "CJ",
+      "Jordan"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Punjab Kings",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 34
+  },
+  {
+    "id": "dl-vettori",
+    "name": "DL Vettori",
+    "aliases": [
+      "DL Vettori",
+      "DL",
+      "Vettori"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 34
+  },
+  {
+    "id": "j-botha",
+    "name": "J Botha",
+    "aliases": [
+      "J Botha",
+      "J",
+      "Botha"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2011",
+      "2012",
+      "2013",
+      "2015"
+    ],
+    "matchCount": 34
+  },
+  {
+    "id": "pd-salt",
+    "name": "PD Salt",
+    "aliases": [
+      "PD Salt",
+      "PD",
+      "Salt"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 34
+  },
+  {
+    "id": "r-sathish",
+    "name": "R Sathish",
+    "aliases": [
+      "R Sathish",
+      "R",
+      "Sathish"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2013",
+      "2016"
+    ],
+    "matchCount": 34
+  },
+  {
+    "id": "bipul-sharma",
+    "name": "Bipul Sharma",
+    "aliases": [
+      "Bipul Sharma",
+      "Bipul",
+      "Sharma"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 33
+  },
+  {
+    "id": "harshit-rana",
+    "name": "Harshit Rana",
+    "aliases": [
+      "Harshit Rana",
+      "Harshit",
+      "Rana"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 33
+  },
+  {
+    "id": "p-awana",
+    "name": "P Awana",
+    "aliases": [
+      "P Awana",
+      "P",
+      "Awana"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 33
+  },
+  {
+    "id": "pv-tambe",
+    "name": "PV Tambe",
+    "aliases": [
+      "PV Tambe",
+      "PV",
+      "Tambe"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 33
+  },
+  {
+    "id": "t-stubbs",
+    "name": "T Stubbs",
+    "aliases": [
+      "T Stubbs",
+      "T",
+      "Stubbs"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 33
+  },
+  {
+    "id": "wd-parnell",
+    "name": "WD Parnell",
+    "aliases": [
+      "WD Parnell",
+      "WD",
+      "Parnell"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Pune Warriors",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2023"
+    ],
+    "matchCount": 33
+  },
+  {
+    "id": "abishek-porel",
+    "name": "Abishek Porel",
+    "aliases": [
+      "Abishek Porel",
+      "Abishek",
+      "Porel"
+    ],
+    "teams": [
+      "Delhi Capitals"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 32
+  },
+  {
+    "id": "db-ravi-teja",
+    "name": "DB Ravi Teja",
+    "aliases": [
+      "DB Ravi Teja",
+      "DB",
+      "Teja",
+      "DB Teja"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 32
+  },
+  {
+    "id": "m-pathirana",
+    "name": "M Pathirana",
+    "aliases": [
+      "M Pathirana",
+      "M",
+      "Pathirana"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 32
+  },
+  {
+    "id": "ml-hayden",
+    "name": "ML Hayden",
+    "aliases": [
+      "ML Hayden",
+      "ML",
+      "Hayden"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "matchCount": 32
+  },
+  {
+    "id": "mukesh-kumar",
+    "name": "Mukesh Kumar",
+    "aliases": [
+      "Mukesh Kumar",
+      "Mukesh",
+      "Kumar"
+    ],
+    "teams": [
+      "Delhi Capitals"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 32
+  },
+  {
+    "id": "shivam-mavi",
+    "name": "Shivam Mavi",
+    "aliases": [
+      "Shivam Mavi",
+      "Shivam",
+      "Mavi"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2018",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 32
+  },
+  {
+    "id": "vg-arora",
+    "name": "VG Arora",
+    "aliases": [
+      "VG Arora",
+      "VG",
+      "Arora"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 32
+  },
+  {
+    "id": "a-ashish-reddy",
+    "name": "A Ashish Reddy",
+    "aliases": [
+      "A Ashish Reddy",
+      "A",
+      "Reddy",
+      "A Reddy"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 31
+  },
+  {
+    "id": "db-das",
+    "name": "DB Das",
+    "aliases": [
+      "DB Das",
+      "DB",
+      "Das"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 31
+  },
+  {
+    "id": "mj-santner",
+    "name": "MJ Santner",
+    "aliases": [
+      "MJ Santner",
+      "MJ",
+      "Santner"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 31
+  },
+  {
+    "id": "mv-boucher",
+    "name": "MV Boucher",
+    "aliases": [
+      "MV Boucher",
+      "MV",
+      "Boucher"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 31
+  },
+  {
+    "id": "navdeep-saini",
+    "name": "Navdeep Saini",
+    "aliases": [
+      "Navdeep Saini",
+      "Navdeep",
+      "Saini"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 31
+  },
+  {
+    "id": "sp-goswami",
+    "name": "SP Goswami",
+    "aliases": [
+      "SP Goswami",
+      "SP",
+      "Goswami"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2018",
+      "2020"
+    ],
+    "matchCount": 31
+  },
+  {
+    "id": "aj-tye",
+    "name": "AJ Tye",
+    "aliases": [
+      "AJ Tye",
+      "AJ",
+      "Tye"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2022"
+    ],
+    "matchCount": 30
+  },
+  {
+    "id": "ca-pujara",
+    "name": "CA Pujara",
+    "aliases": [
+      "CA Pujara",
+      "CA",
+      "Pujara"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 30
+  },
+  {
+    "id": "cj-anderson",
+    "name": "CJ Anderson",
+    "aliases": [
+      "CJ Anderson",
+      "CJ",
+      "Anderson"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 30
+  },
+  {
+    "id": "ramandeep-singh",
+    "name": "Ramandeep Singh",
+    "aliases": [
+      "Ramandeep Singh",
+      "Ramandeep",
+      "Singh"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 30
+  },
+  {
+    "id": "st-jayasuriya",
+    "name": "ST Jayasuriya",
+    "aliases": [
+      "ST Jayasuriya",
+      "ST",
+      "Jayasuriya"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "matchCount": 30
+  },
+  {
+    "id": "sw-billings",
+    "name": "SW Billings",
+    "aliases": [
+      "SW Billings",
+      "SW",
+      "Billings"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2022"
+    ],
+    "matchCount": 30
+  },
+  {
+    "id": "al-menaria",
+    "name": "AL Menaria",
+    "aliases": [
+      "AL Menaria",
+      "AL",
+      "Menaria"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "as-rajpoot",
+    "name": "AS Rajpoot",
+    "aliases": [
+      "AS Rajpoot",
+      "AS",
+      "Rajpoot"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2013",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "c-green",
+    "name": "C Green",
+    "aliases": [
+      "C Green",
+      "C",
+      "Green"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2023",
+      "2024"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "dp-conway",
+    "name": "DP Conway",
+    "aliases": [
+      "DP Conway",
+      "DP",
+      "Conway"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "dp-nannes",
+    "name": "DP Nannes",
+    "aliases": [
+      "DP Nannes",
+      "DP",
+      "Nannes"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2013"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "gc-smith",
+    "name": "GC Smith",
+    "aliases": [
+      "GC Smith",
+      "GC",
+      "Smith"
+    ],
+    "teams": [
+      "Pune Warriors",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "jd-ryder",
+    "name": "JD Ryder",
+    "aliases": [
+      "JD Ryder",
+      "JD",
+      "Ryder"
+    ],
+    "teams": [
+      "Pune Warriors",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "lmp-simmons",
+    "name": "LMP Simmons",
+    "aliases": [
+      "LMP Simmons",
+      "LMP",
+      "Simmons"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2016",
+      "2017"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "m-kaif",
+    "name": "M Kaif",
+    "aliases": [
+      "M Kaif",
+      "M",
+      "Kaif"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "rn-ten-doeschate",
+    "name": "RN ten Doeschate",
+    "aliases": [
+      "RN ten Doeschate",
+      "RN",
+      "Doeschate",
+      "RN Doeschate"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 29
+  },
+  {
+    "id": "harmeet-singh",
+    "name": "Harmeet Singh",
+    "aliases": [
+      "Harmeet Singh",
+      "Harmeet",
+      "Singh"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kings XI Punjab",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 28
+  },
+  {
+    "id": "nithish-kumar-reddy",
+    "name": "Nithish Kumar Reddy",
+    "aliases": [
+      "Nithish Kumar Reddy",
+      "Nithish",
+      "Reddy",
+      "Nithish Reddy"
+    ],
+    "teams": [
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 28
+  },
+  {
+    "id": "r-powell",
+    "name": "R Powell",
+    "aliases": [
+      "R Powell",
+      "R",
+      "Powell"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 28
+  },
+  {
+    "id": "a-manohar",
+    "name": "A Manohar",
+    "aliases": [
+      "A Manohar",
+      "A",
+      "Manohar"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 27
+  },
+  {
+    "id": "de-bollinger",
+    "name": "DE Bollinger",
+    "aliases": [
+      "DE Bollinger",
+      "DE",
+      "Bollinger"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 27
+  },
+  {
+    "id": "e-lewis",
+    "name": "E Lewis",
+    "aliases": [
+      "E Lewis",
+      "E",
+      "Lewis"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 27
+  },
+  {
+    "id": "lalit-yadav",
+    "name": "Lalit Yadav",
+    "aliases": [
+      "Lalit Yadav",
+      "Lalit",
+      "Yadav"
+    ],
+    "teams": [
+      "Delhi Capitals"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 27
+  },
+  {
+    "id": "rr-powar",
+    "name": "RR Powar",
+    "aliases": [
+      "RR Powar",
+      "RR",
+      "Powar"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kochi Tuskers Kerala"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 27
+  },
+  {
+    "id": "suyash-sharma",
+    "name": "Suyash Sharma",
+    "aliases": [
+      "Suyash Sharma",
+      "Suyash",
+      "Sharma"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 27
+  },
+  {
+    "id": "umran-malik",
+    "name": "Umran Malik",
+    "aliases": [
+      "Umran Malik",
+      "Umran",
+      "Malik"
+    ],
+    "teams": [
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 26
+  },
+  {
+    "id": "y-nagar",
+    "name": "Y Nagar",
+    "aliases": [
+      "Y Nagar",
+      "Y",
+      "Nagar"
+    ],
+    "teams": [
+      "Delhi Daredevils"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 26
+  },
+  {
+    "id": "basil-thampi",
+    "name": "Basil Thampi",
+    "aliases": [
+      "Basil Thampi",
+      "Basil",
+      "Thampi"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2022"
+    ],
+    "matchCount": 25
+  },
+  {
+    "id": "c-de-grandhomme",
+    "name": "C de Grandhomme",
+    "aliases": [
+      "C de Grandhomme",
+      "C",
+      "Grandhomme",
+      "C Grandhomme"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 25
+  },
+  {
+    "id": "dh-yagnik",
+    "name": "DH Yagnik",
+    "aliases": [
+      "DH Yagnik",
+      "DH",
+      "Yagnik"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 25
+  },
+  {
+    "id": "ic-pandey",
+    "name": "IC Pandey",
+    "aliases": [
+      "IC Pandey",
+      "IC",
+      "Pandey"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 25
+  },
+  {
+    "id": "kk-cooper",
+    "name": "KK Cooper",
+    "aliases": [
+      "KK Cooper",
+      "KK",
+      "Cooper"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 25
+  },
+  {
+    "id": "r-sai-kishore",
+    "name": "R Sai Kishore",
+    "aliases": [
+      "R Sai Kishore",
+      "R",
+      "Kishore",
+      "R Kishore"
+    ],
+    "teams": [
+      "Gujarat Titans"
+    ],
+    "seasons": [
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 25
+  },
+  {
+    "id": "anuj-rawat",
+    "name": "Anuj Rawat",
+    "aliases": [
+      "Anuj Rawat",
+      "Anuj",
+      "Rawat"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 24
+  },
+  {
+    "id": "ashutosh-sharma",
+    "name": "Ashutosh Sharma",
+    "aliases": [
+      "Ashutosh Sharma",
+      "Ashutosh",
+      "Sharma"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 24
+  },
+  {
+    "id": "bb-sran",
+    "name": "BB Sran",
+    "aliases": [
+      "BB Sran",
+      "BB",
+      "Sran"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 24
+  },
+  {
+    "id": "gh-vihari",
+    "name": "GH Vihari",
+    "aliases": [
+      "GH Vihari",
+      "GH",
+      "Vihari"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2015",
+      "2019"
+    ],
+    "matchCount": 24
+  },
+  {
+    "id": "mohammad-nabi",
+    "name": "Mohammad Nabi",
+    "aliases": [
+      "Mohammad Nabi",
+      "Mohammad",
+      "Nabi"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2024"
+    ],
+    "matchCount": 24
+  },
+  {
+    "id": "mohsin-khan",
+    "name": "Mohsin Khan",
+    "aliases": [
+      "Mohsin Khan",
+      "Mohsin",
+      "Khan"
+    ],
+    "teams": [
+      "Lucknow Super Giants"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 24
+  },
+  {
+    "id": "rs-bopara",
+    "name": "RS Bopara",
+    "aliases": [
+      "RS Bopara",
+      "RS",
+      "Bopara"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2015"
+    ],
+    "matchCount": 24
+  },
+  {
+    "id": "a-singh",
+    "name": "A Singh",
+    "aliases": [
+      "A Singh",
+      "A",
+      "Singh"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "anureet-singh",
+    "name": "Anureet Singh",
+    "aliases": [
+      "Anureet Singh",
+      "Anureet",
+      "Singh"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "azhar-mahmood",
+    "name": "Azhar Mahmood",
+    "aliases": [
+      "Azhar Mahmood",
+      "Azhar",
+      "Mahmood"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2015"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "b-chipli",
+    "name": "B Chipli",
+    "aliases": [
+      "B Chipli",
+      "B",
+      "Chipli"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "naman-dhir",
+    "name": "Naman Dhir",
+    "aliases": [
+      "Naman Dhir",
+      "Naman",
+      "Dhir"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "oa-shah",
+    "name": "OA Shah",
+    "aliases": [
+      "OA Shah",
+      "OA",
+      "Shah"
+    ],
+    "teams": [
+      "Kochi Tuskers Kerala",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "pc-valthaty",
+    "name": "PC Valthaty",
+    "aliases": [
+      "PC Valthaty",
+      "PC",
+      "Valthaty"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "pk-garg",
+    "name": "PK Garg",
+    "aliases": [
+      "PK Garg",
+      "PK",
+      "Garg"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "se-rutherford",
+    "name": "SE Rutherford",
+    "aliases": [
+      "SE Rutherford",
+      "SE",
+      "Rutherford"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Gujarat Titans",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2019",
+      "2022",
+      "2025"
+    ],
+    "matchCount": 23
+  },
+  {
+    "id": "a-raghuvanshi",
+    "name": "A Raghuvanshi",
+    "aliases": [
+      "A Raghuvanshi",
+      "A",
+      "Raghuvanshi"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "a-zampa",
+    "name": "A Zampa",
+    "aliases": [
+      "A Zampa",
+      "A",
+      "Zampa"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2020",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "as-joseph",
+    "name": "AS Joseph",
+    "aliases": [
+      "AS Joseph",
+      "AS",
+      "Joseph"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2019",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "as-raut",
+    "name": "AS Raut",
+    "aliases": [
+      "AS Raut",
+      "AS",
+      "Raut"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "ankit-sharma",
+    "name": "Ankit Sharma",
+    "aliases": [
+      "Ankit Sharma",
+      "Ankit",
+      "Sharma"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Rising Pune Supergiants",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "djg-sammy",
+    "name": "DJG Sammy",
+    "aliases": [
+      "DJG Sammy",
+      "DJG",
+      "Sammy"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "j-suchith",
+    "name": "J Suchith",
+    "aliases": [
+      "J Suchith",
+      "J",
+      "Suchith"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2019",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "k-goel",
+    "name": "K Goel",
+    "aliases": [
+      "K Goel",
+      "K",
+      "Goel"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "rr-rossouw",
+    "name": "RR Rossouw",
+    "aliases": [
+      "RR Rossouw",
+      "RR",
+      "Rossouw"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Punjab Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2014",
+      "2015",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "s-sohal",
+    "name": "S Sohal",
+    "aliases": [
+      "S Sohal",
+      "S",
+      "Sohal"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 22
+  },
+  {
+    "id": "aa-jhunjhunwala",
+    "name": "AA Jhunjhunwala",
+    "aliases": [
+      "AA Jhunjhunwala",
+      "AA",
+      "Jhunjhunwala"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Pune Warriors",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "bcj-cutting",
+    "name": "BCJ Cutting",
+    "aliases": [
+      "BCJ Cutting",
+      "BCJ",
+      "Cutting"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2014",
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "cr-woakes",
+    "name": "CR Woakes",
+    "aliases": [
+      "CR Woakes",
+      "CR",
+      "Woakes"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2021"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "gb-hogg",
+    "name": "GB Hogg",
+    "aliases": [
+      "GB Hogg",
+      "GB",
+      "Hogg"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "jj-roy",
+    "name": "JJ Roy",
+    "aliases": [
+      "JJ Roy",
+      "JJ",
+      "Roy"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Lions",
+      "Kolkata Knight Riders",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2017",
+      "2018",
+      "2021",
+      "2023"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "jr-hopes",
+    "name": "JR Hopes",
+    "aliases": [
+      "JR Hopes",
+      "JR",
+      "Hopes"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2011"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "re-van-der-merwe",
+    "name": "RE van der Merwe",
+    "aliases": [
+      "RE van der Merwe",
+      "RE",
+      "Merwe",
+      "RE Merwe"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "sw-tait",
+    "name": "SW Tait",
+    "aliases": [
+      "SW Tait",
+      "SW",
+      "Tait"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "ubt-chand",
+    "name": "UBT Chand",
+    "aliases": [
+      "UBT Chand",
+      "UBT",
+      "Chand"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "wg-jacks",
+    "name": "WG Jacks",
+    "aliases": [
+      "WG Jacks",
+      "WG",
+      "Jacks"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "yash-thakur",
+    "name": "Yash Thakur",
+    "aliases": [
+      "Yash Thakur",
+      "Yash",
+      "Thakur"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 21
+  },
+  {
+    "id": "c-sakariya",
+    "name": "C Sakariya",
+    "aliases": [
+      "C Sakariya",
+      "C",
+      "Sakariya"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "j-yadav",
+    "name": "J Yadav",
+    "aliases": [
+      "J Yadav",
+      "J",
+      "Yadav"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Titans",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2019",
+      "2020",
+      "2021",
+      "2023"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "jec-franklin",
+    "name": "JEC Franklin",
+    "aliases": [
+      "JEC Franklin",
+      "JEC",
+      "Franklin"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2011",
+      "2012"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "kartik-tyagi",
+    "name": "Kartik Tyagi",
+    "aliases": [
+      "Kartik Tyagi",
+      "Kartik",
+      "Tyagi"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "mf-maharoof",
+    "name": "MF Maharoof",
+    "aliases": [
+      "MF Maharoof",
+      "MF",
+      "Maharoof"
+    ],
+    "teams": [
+      "Delhi Daredevils"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "mujeeb-ur-rahman",
+    "name": "Mujeeb Ur Rahman",
+    "aliases": [
+      "Mujeeb Ur Rahman",
+      "Mujeeb",
+      "Rahman",
+      "Mujeeb Rahman"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2025"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "pvd-chameera",
+    "name": "PVD Chameera",
+    "aliases": [
+      "PVD Chameera",
+      "PVD",
+      "Chameera"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants"
+    ],
+    "seasons": [
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "s-anirudha",
+    "name": "S Anirudha",
+    "aliases": [
+      "S Anirudha",
+      "S",
+      "Anirudha"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2008",
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "sa-asnodkar",
+    "name": "SA Asnodkar",
+    "aliases": [
+      "SA Asnodkar",
+      "SA",
+      "Asnodkar"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "sachin-baby",
+    "name": "Sachin Baby",
+    "aliases": [
+      "Sachin Baby",
+      "Sachin",
+      "Baby"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2016",
+      "2017",
+      "2021",
+      "2025"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "vvs-laxman",
+    "name": "VVS Laxman",
+    "aliases": [
+      "VVS Laxman",
+      "VVS",
+      "Laxman"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kochi Tuskers Kerala"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 20
+  },
+  {
+    "id": "vrv-singh",
+    "name": "VRV Singh",
+    "aliases": [
+      "VRV Singh",
+      "VRV",
+      "Singh"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "matchCount": 19
+  },
+  {
+    "id": "arshad-khan",
+    "name": "Arshad Khan",
+    "aliases": [
+      "Arshad Khan",
+      "Arshad",
+      "Khan"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Lucknow Super Giants",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "d-wiese",
+    "name": "D Wiese",
+    "aliases": [
+      "D Wiese",
+      "D",
+      "Wiese"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2023"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "jdp-oram",
+    "name": "JDP Oram",
+    "aliases": [
+      "JDP Oram",
+      "JDP",
+      "Oram"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011",
+      "2013"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "m-rawat",
+    "name": "M Rawat",
+    "aliases": [
+      "M Rawat",
+      "M",
+      "Rawat"
+    ],
+    "teams": [
+      "Pune Warriors",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2013"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "md-mishra",
+    "name": "MD Mishra",
+    "aliases": [
+      "MD Mishra",
+      "MD",
+      "Mishra"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "naveen-ul-haq",
+    "name": "Naveen-ul-Haq",
+    "aliases": [
+      "Naveen-ul-Haq"
+    ],
+    "teams": [
+      "Lucknow Super Giants"
+    ],
+    "seasons": [
+      "2023",
+      "2024"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "priyansh-arya",
+    "name": "Priyansh Arya",
+    "aliases": [
+      "Priyansh Arya",
+      "Priyansh",
+      "Arya"
+    ],
+    "teams": [
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2025"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "r-mclaren",
+    "name": "R McLaren",
+    "aliases": [
+      "R McLaren",
+      "R",
+      "McLaren"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2013"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "r-ravindra",
+    "name": "R Ravindra",
+    "aliases": [
+      "R Ravindra",
+      "R",
+      "Ravindra"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "r-shepherd",
+    "name": "R Shepherd",
+    "aliases": [
+      "R Shepherd",
+      "R",
+      "Shepherd"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "rp-meredith",
+    "name": "RP Meredith",
+    "aliases": [
+      "RP Meredith",
+      "RP",
+      "Meredith"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "rahmanullah-gurbaz",
+    "name": "Rahmanullah Gurbaz",
+    "aliases": [
+      "Rahmanullah Gurbaz",
+      "Rahmanullah",
+      "Gurbaz"
+    ],
+    "teams": [
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 18
+  },
+  {
+    "id": "an-ahmed",
+    "name": "AN Ahmed",
+    "aliases": [
+      "AN Ahmed",
+      "AN",
+      "Ahmed"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "akash-madhwal",
+    "name": "Akash Madhwal",
+    "aliases": [
+      "Akash Madhwal",
+      "Akash",
+      "Madhwal"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "azmatullah-omarzai",
+    "name": "Azmatullah Omarzai",
+    "aliases": [
+      "Azmatullah Omarzai",
+      "Azmatullah",
+      "Omarzai"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "ba-bhatt",
+    "name": "BA Bhatt",
+    "aliases": [
+      "BA Bhatt",
+      "BA",
+      "Bhatt"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "bw-hilfenhaus",
+    "name": "BW Hilfenhaus",
+    "aliases": [
+      "BW Hilfenhaus",
+      "BW",
+      "Hilfenhaus"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2012",
+      "2014"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "jp-behrendorff",
+    "name": "JP Behrendorff",
+    "aliases": [
+      "JP Behrendorff",
+      "JP",
+      "Behrendorff"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2019",
+      "2023"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "kb-arun-karthik",
+    "name": "KB Arun Karthik",
+    "aliases": [
+      "KB Arun Karthik",
+      "KB",
+      "Karthik",
+      "KB Karthik"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "la-pomersbach",
+    "name": "LA Pomersbach",
+    "aliases": [
+      "LA Pomersbach",
+      "LA",
+      "Pomersbach"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011",
+      "2013"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "nt-ellis",
+    "name": "NT Ellis",
+    "aliases": [
+      "NT Ellis",
+      "NT",
+      "Ellis"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "pankaj-singh",
+    "name": "Pankaj Singh",
+    "aliases": [
+      "Pankaj Singh",
+      "Pankaj",
+      "Singh"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "vy-mahesh",
+    "name": "VY Mahesh",
+    "aliases": [
+      "VY Mahesh",
+      "VY",
+      "Mahesh"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Daredevils"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2012"
+    ],
+    "matchCount": 17
+  },
+  {
+    "id": "a-mithun",
+    "name": "A Mithun",
+    "aliases": [
+      "A Mithun",
+      "A",
+      "Mithun"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "cr-brathwaite",
+    "name": "CR Brathwaite",
+    "aliases": [
+      "CR Brathwaite",
+      "CR",
+      "Brathwaite"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kolkata Knight Riders",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "d-brevis",
+    "name": "D Brevis",
+    "aliases": [
+      "D Brevis",
+      "D",
+      "Brevis"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "dr-sams",
+    "name": "DR Sams",
+    "aliases": [
+      "DR Sams",
+      "DR",
+      "Sams"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "hm-amla",
+    "name": "HM Amla",
+    "aliases": [
+      "HM Amla",
+      "HM",
+      "Amla"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2016",
+      "2017"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "joginder-sharma",
+    "name": "Joginder Sharma",
+    "aliases": [
+      "Joginder Sharma",
+      "Joginder",
+      "Sharma"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "k-kartikeya",
+    "name": "K Kartikeya",
+    "aliases": [
+      "K Kartikeya",
+      "K",
+      "Kartikeya"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "l-ngidi",
+    "name": "L Ngidi",
+    "aliases": [
+      "L Ngidi",
+      "L",
+      "Ngidi"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2018",
+      "2020",
+      "2021",
+      "2025"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "mukesh-choudhary",
+    "name": "Mukesh Choudhary",
+    "aliases": [
+      "Mukesh Choudhary",
+      "Mukesh",
+      "Choudhary"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "pr-shah",
+    "name": "PR Shah",
+    "aliases": [
+      "PR Shah",
+      "PR",
+      "Shah"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "vijaykumar-vyshak",
+    "name": "Vijaykumar Vyshak",
+    "aliases": [
+      "Vijaykumar Vyshak",
+      "Vijaykumar",
+      "Vyshak"
+    ],
+    "teams": [
+      "Punjab Kings",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "yv-takawale",
+    "name": "YV Takawale",
+    "aliases": [
+      "YV Takawale",
+      "YV",
+      "Takawale"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2014"
+    ],
+    "matchCount": 16
+  },
+  {
+    "id": "ac-thomas",
+    "name": "AC Thomas",
+    "aliases": [
+      "AC Thomas",
+      "AC",
+      "Thomas"
+    ],
+    "teams": [
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2011",
+      "2012"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "b-akhil",
+    "name": "B Akhil",
+    "aliases": [
+      "B Akhil",
+      "B",
+      "Akhil"
+    ],
+    "teams": [
+      "Kochi Tuskers Kerala",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2011"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "ca-ingram",
+    "name": "CA Ingram",
+    "aliases": [
+      "CA Ingram",
+      "CA",
+      "Ingram"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils"
+    ],
+    "seasons": [
+      "2011",
+      "2019"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "dj-mitchell",
+    "name": "DJ Mitchell",
+    "aliases": [
+      "DJ Mitchell",
+      "DJ",
+      "Mitchell"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2022",
+      "2024"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "j-fraser-mcgurk",
+    "name": "J Fraser-McGurk",
+    "aliases": [
+      "J Fraser-McGurk",
+      "J",
+      "Fraser-McGurk"
+    ],
+    "teams": [
+      "Delhi Capitals"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "kw-richardson",
+    "name": "KW Richardson",
+    "aliases": [
+      "KW Richardson",
+      "KW",
+      "Richardson"
+    ],
+    "teams": [
+      "Pune Warriors",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2016",
+      "2021"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "mn-samuels",
+    "name": "MN Samuels",
+    "aliases": [
+      "MN Samuels",
+      "MN",
+      "Samuels"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2012",
+      "2013",
+      "2017"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "ms-wade",
+    "name": "MS Wade",
+    "aliases": [
+      "MS Wade",
+      "MS",
+      "Wade"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Gujarat Titans"
+    ],
+    "seasons": [
+      "2011",
+      "2022",
+      "2024"
+    ],
+    "matchCount": 15
+  },
+  {
+    "id": "ad-nath",
+    "name": "AD Nath",
+    "aliases": [
+      "AD Nath",
+      "AD",
+      "Nath"
+    ],
+    "teams": [
+      "Gujarat Lions",
+      "Kings XI Punjab",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "akash-deep",
+    "name": "Akash Deep",
+    "aliases": [
+      "Akash Deep",
+      "Akash",
+      "Deep"
+    ],
+    "teams": [
+      "Lucknow Super Giants",
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "aniket-verma",
+    "name": "Aniket Verma",
+    "aliases": [
+      "Aniket Verma",
+      "Aniket",
+      "Verma"
+    ],
+    "teams": [
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2025"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "g-coetzee",
+    "name": "G Coetzee",
+    "aliases": [
+      "G Coetzee",
+      "G",
+      "Coetzee"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "gd-mcgrath",
+    "name": "GD McGrath",
+    "aliases": [
+      "GD McGrath",
+      "GD",
+      "McGrath"
+    ],
+    "teams": [
+      "Delhi Daredevils"
+    ],
+    "seasons": [
+      "2008"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "jds-neesham",
+    "name": "JDS Neesham",
+    "aliases": [
+      "JDS Neesham",
+      "JDS",
+      "Neesham"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2014",
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "rd-rickelton",
+    "name": "RD Rickelton",
+    "aliases": [
+      "RD Rickelton",
+      "RD",
+      "Rickelton"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2025"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "s-tyagi",
+    "name": "S Tyagi",
+    "aliases": [
+      "S Tyagi",
+      "S",
+      "Tyagi"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2009",
+      "2010"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "sj-srivastava",
+    "name": "SJ Srivastava",
+    "aliases": [
+      "SJ Srivastava",
+      "SJ",
+      "Srivastava"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2010",
+      "2011"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "sameer-rizvi",
+    "name": "Sameer Rizvi",
+    "aliases": [
+      "Sameer Rizvi",
+      "Sameer",
+      "Rizvi"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Delhi Capitals"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "simarjeet-singh",
+    "name": "Simarjeet Singh",
+    "aliases": [
+      "Simarjeet Singh",
+      "Simarjeet",
+      "Singh"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "swapnil-singh",
+    "name": "Swapnil Singh",
+    "aliases": [
+      "Swapnil Singh",
+      "Swapnil",
+      "Singh"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Lucknow Super Giants",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "v-nigam",
+    "name": "V Nigam",
+    "aliases": [
+      "V Nigam",
+      "V",
+      "Nigam"
+    ],
+    "teams": [
+      "Delhi Capitals"
+    ],
+    "seasons": [
+      "2025"
+    ],
+    "matchCount": 14
+  },
+  {
+    "id": "aa-chavan",
+    "name": "AA Chavan",
+    "aliases": [
+      "AA Chavan",
+      "AA",
+      "Chavan"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "ad-mascarenhas",
+    "name": "AD Mascarenhas",
+    "aliases": [
+      "AD Mascarenhas",
+      "AD",
+      "Mascarenhas"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "c-munro",
+    "name": "C Munro",
+    "aliases": [
+      "C Munro",
+      "C",
+      "Munro"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Delhi Daredevils",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2016",
+      "2018",
+      "2019"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "cm-gautam",
+    "name": "CM Gautam",
+    "aliases": [
+      "CM Gautam",
+      "CM",
+      "Gautam"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "ds-rathi",
+    "name": "DS Rathi",
+    "aliases": [
+      "DS Rathi",
+      "DS",
+      "Rathi"
+    ],
+    "teams": [
+      "Lucknow Super Giants"
+    ],
+    "seasons": [
+      "2025"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "hr-shokeen",
+    "name": "HR Shokeen",
+    "aliases": [
+      "HR Shokeen",
+      "HR",
+      "Shokeen"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2022",
+      "2023"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "ka-jamieson",
+    "name": "KA Jamieson",
+    "aliases": [
+      "KA Jamieson",
+      "KA",
+      "Jamieson"
+    ],
+    "teams": [
+      "Punjab Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2021",
+      "2025"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "kp-appanna",
+    "name": "KP Appanna",
+    "aliases": [
+      "KP Appanna",
+      "KP",
+      "Appanna"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2012"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "kr-mayers",
+    "name": "KR Mayers",
+    "aliases": [
+      "KR Mayers",
+      "KR",
+      "Mayers"
+    ],
+    "teams": [
+      "Lucknow Super Giants"
+    ],
+    "seasons": [
+      "2023"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "mj-guptill",
+    "name": "MJ Guptill",
+    "aliases": [
+      "MJ Guptill",
+      "MJ",
+      "Guptill"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2019"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "n-jagadeesan",
+    "name": "N Jagadeesan",
+    "aliases": [
+      "N Jagadeesan",
+      "N",
+      "Jagadeesan"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2020",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "p-dogra",
+    "name": "P Dogra",
+    "aliases": [
+      "P Dogra",
+      "P",
+      "Dogra"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2010",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "pbb-rajapaksa",
+    "name": "PBB Rajapaksa",
+    "aliases": [
+      "PBB Rajapaksa",
+      "PBB",
+      "Rajapaksa"
+    ],
+    "teams": [
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2022",
+      "2023"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "rv-gomez",
+    "name": "RV Gomez",
+    "aliases": [
+      "RV Gomez",
+      "RV",
+      "Gomez"
+    ],
+    "teams": [
+      "Kochi Tuskers Kerala",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2011",
+      "2013"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "rasikh-salam",
+    "name": "Rasikh Salam",
+    "aliases": [
+      "Rasikh Salam",
+      "Rasikh",
+      "Salam"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Mumbai Indians",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2019",
+      "2022",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "sb-dubey",
+    "name": "SB Dubey",
+    "aliases": [
+      "SB Dubey",
+      "SB",
+      "Dubey"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "sm-pollock",
+    "name": "SM Pollock",
+    "aliases": [
+      "SM Pollock",
+      "SM",
+      "Pollock"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "tk-curran",
+    "name": "TK Curran",
+    "aliases": [
+      "TK Curran",
+      "TK",
+      "Curran"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2018",
+      "2020",
+      "2021"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "vs-malik",
+    "name": "VS Malik",
+    "aliases": [
+      "VS Malik",
+      "VS",
+      "Malik"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2013",
+      "2014"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "wpujc-vaas",
+    "name": "WPUJC Vaas",
+    "aliases": [
+      "WPUJC Vaas",
+      "WPUJC",
+      "Vaas"
+    ],
+    "teams": [
+      "Deccan Chargers"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010"
+    ],
+    "matchCount": 13
+  },
+  {
+    "id": "a-chandila",
+    "name": "A Chandila",
+    "aliases": [
+      "A Chandila",
+      "A",
+      "Chandila"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2012",
+      "2013"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "ag-murtaza",
+    "name": "AG Murtaza",
+    "aliases": [
+      "AG Murtaza",
+      "AG",
+      "Murtaza"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "aman-hakim-khan",
+    "name": "Aman Hakim Khan",
+    "aliases": [
+      "Aman Hakim Khan",
+      "Aman",
+      "Khan",
+      "Aman Khan"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2022",
+      "2023"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "fy-fazal",
+    "name": "FY Fazal",
+    "aliases": [
+      "FY Fazal",
+      "FY",
+      "Fazal"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2010",
+      "2011"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "fazalhaq-farooqi",
+    "name": "Fazalhaq Farooqi",
+    "aliases": [
+      "Fazalhaq Farooqi",
+      "Fazalhaq",
+      "Farooqi"
+    ],
+    "teams": [
+      "Rajasthan Royals",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "jp-inglis",
+    "name": "JP Inglis",
+    "aliases": [
+      "JP Inglis",
+      "JP",
+      "Inglis"
+    ],
+    "teams": [
+      "Punjab Kings"
+    ],
+    "seasons": [
+      "2025"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "kl-nagarkoti",
+    "name": "KL Nagarkoti",
+    "aliases": [
+      "KL Nagarkoti",
+      "KL",
+      "Nagarkoti"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2020",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "kr-sen",
+    "name": "KR Sen",
+    "aliases": [
+      "KR Sen",
+      "KR",
+      "Sen"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "mj-lumb",
+    "name": "MJ Lumb",
+    "aliases": [
+      "MJ Lumb",
+      "MJ",
+      "Lumb"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2010",
+      "2011"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "pa-reddy",
+    "name": "PA Reddy",
+    "aliases": [
+      "PA Reddy",
+      "PA",
+      "Reddy"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2012",
+      "2013"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "r-rampaul",
+    "name": "R Rampaul",
+    "aliases": [
+      "R Rampaul",
+      "R",
+      "Rampaul"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2013",
+      "2014"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "s-badree",
+    "name": "S Badree",
+    "aliases": [
+      "S Badree",
+      "S",
+      "Badree"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Rajasthan Royals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2017"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "sb-bangar",
+    "name": "SB Bangar",
+    "aliases": [
+      "SB Bangar",
+      "SB",
+      "Bangar"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2008",
+      "2009"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "sb-styris",
+    "name": "SB Styris",
+    "aliases": [
+      "SB Styris",
+      "SB",
+      "Styris"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Deccan Chargers"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "wa-mota",
+    "name": "WA Mota",
+    "aliases": [
+      "WA Mota",
+      "WA",
+      "Mota"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009"
+    ],
+    "matchCount": 12
+  },
+  {
+    "id": "a-kamboj",
+    "name": "A Kamboj",
+    "aliases": [
+      "A Kamboj",
+      "A",
+      "Kamboj"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2024",
+      "2025"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "as-roy",
+    "name": "AS Roy",
+    "aliases": [
+      "AS Roy",
+      "AS",
+      "Roy"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2019",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "dj-willey",
+    "name": "DJ Willey",
+    "aliases": [
+      "DJ Willey",
+      "DJ",
+      "Willey"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2018",
+      "2022",
+      "2023"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "hc-brook",
+    "name": "HC Brook",
+    "aliases": [
+      "HC Brook",
+      "HC",
+      "Brook"
+    ],
+    "teams": [
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2023"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "j-little",
+    "name": "J Little",
+    "aliases": [
+      "J Little",
+      "J",
+      "Little"
+    ],
+    "teams": [
+      "Gujarat Titans"
+    ],
+    "seasons": [
+      "2023",
+      "2024"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "j-syed-mohammad",
+    "name": "J Syed Mohammad",
+    "aliases": [
+      "J Syed Mohammad",
+      "J",
+      "Mohammad",
+      "J Mohammad"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "kc-cariappa",
+    "name": "KC Cariappa",
+    "aliases": [
+      "KC Cariappa",
+      "KC",
+      "Cariappa"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2015",
+      "2016",
+      "2017",
+      "2019"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "parvez-rasool",
+    "name": "Parvez Rasool",
+    "aliases": [
+      "Parvez Rasool",
+      "Parvez",
+      "Rasool"
+    ],
+    "teams": [
+      "Pune Warriors",
+      "Royal Challengers Bangalore",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2013",
+      "2014",
+      "2015",
+      "2016"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "s-rana",
+    "name": "S Rana",
+    "aliases": [
+      "S Rana",
+      "S",
+      "Rana"
+    ],
+    "teams": [
+      "Pune Warriors",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2011",
+      "2014"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "sd-chitnis",
+    "name": "SD Chitnis",
+    "aliases": [
+      "SD Chitnis",
+      "SD",
+      "Chitnis"
+    ],
+    "teams": [
+      "Kings XI Punjab",
+      "Mumbai Indians",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2011",
+      "2012"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "sm-katich",
+    "name": "SM Katich",
+    "aliases": [
+      "SM Katich",
+      "SM",
+      "Katich"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2008",
+      "2009"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "ss-prabhudessai",
+    "name": "SS Prabhudessai",
+    "aliases": [
+      "SS Prabhudessai",
+      "SS",
+      "Prabhudessai"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore",
+      "Royal Challengers Bengaluru"
+    ],
+    "seasons": [
+      "2022",
+      "2023",
+      "2024"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "sohail-tanvir",
+    "name": "Sohail Tanvir",
+    "aliases": [
+      "Sohail Tanvir",
+      "Sohail",
+      "Tanvir"
+    ],
+    "teams": [
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2008"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "ya-abdulla",
+    "name": "YA Abdulla",
+    "aliases": [
+      "YA Abdulla",
+      "YA",
+      "Abdulla"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2009",
+      "2010"
+    ],
+    "matchCount": 11
+  },
+  {
+    "id": "ab-mcdonald",
+    "name": "AB McDonald",
+    "aliases": [
+      "AB McDonald",
+      "AB",
+      "McDonald"
+    ],
+    "teams": [
+      "Delhi Daredevils",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2009",
+      "2010",
+      "2011",
+      "2012",
+      "2013"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "af-milne",
+    "name": "AF Milne",
+    "aliases": [
+      "AF Milne",
+      "AF",
+      "Milne"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2016",
+      "2017",
+      "2021",
+      "2022"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "akash-singh",
+    "name": "Akash Singh",
+    "aliases": [
+      "Akash Singh",
+      "Akash",
+      "Singh"
+    ],
+    "teams": [
+      "Chennai Super Kings",
+      "Lucknow Super Giants",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2021",
+      "2023",
+      "2025"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "atharva-taide",
+    "name": "Atharva Taide",
+    "aliases": [
+      "Atharva Taide",
+      "Atharva",
+      "Taide"
+    ],
+    "teams": [
+      "Punjab Kings",
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "baw-mendis",
+    "name": "BAW Mendis",
+    "aliases": [
+      "BAW Mendis",
+      "BAW",
+      "Mendis"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Pune Warriors"
+    ],
+    "seasons": [
+      "2008",
+      "2009",
+      "2010",
+      "2013"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "crd-fernando",
+    "name": "CRD Fernando",
+    "aliases": [
+      "CRD Fernando",
+      "CRD",
+      "Fernando"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2010"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "i-udana",
+    "name": "I Udana",
+    "aliases": [
+      "I Udana",
+      "I",
+      "Udana"
+    ],
+    "teams": [
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2020"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "j-theron",
+    "name": "J Theron",
+    "aliases": [
+      "J Theron",
+      "J",
+      "Theron"
+    ],
+    "teams": [
+      "Deccan Chargers",
+      "Kings XI Punjab",
+      "Rajasthan Royals"
+    ],
+    "seasons": [
+      "2010",
+      "2012",
+      "2015"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "jl-pattinson",
+    "name": "JL Pattinson",
+    "aliases": [
+      "JL Pattinson",
+      "JL",
+      "Pattinson"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2020"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "ks-bharat",
+    "name": "KS Bharat",
+    "aliases": [
+      "KS Bharat",
+      "KS",
+      "Bharat"
+    ],
+    "teams": [
+      "Delhi Capitals",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2021",
+      "2022"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "n-saini",
+    "name": "N Saini",
+    "aliases": [
+      "N Saini",
+      "N",
+      "Saini"
+    ],
+    "teams": [
+      "Kings XI Punjab"
+    ],
+    "seasons": [
+      "2012"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "rr-raje",
+    "name": "RR Raje",
+    "aliases": [
+      "RR Raje",
+      "RR",
+      "Raje"
+    ],
+    "teams": [
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2009"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "rt-ponting",
+    "name": "RT Ponting",
+    "aliases": [
+      "RT Ponting",
+      "RT",
+      "Ponting"
+    ],
+    "teams": [
+      "Kolkata Knight Riders",
+      "Mumbai Indians"
+    ],
+    "seasons": [
+      "2008",
+      "2013"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "s-kaushik",
+    "name": "S Kaushik",
+    "aliases": [
+      "S Kaushik",
+      "S",
+      "Kaushik"
+    ],
+    "teams": [
+      "Gujarat Lions"
+    ],
+    "seasons": [
+      "2016",
+      "2017"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "s-sandeep-warrier",
+    "name": "S Sandeep Warrier",
+    "aliases": [
+      "S Sandeep Warrier",
+      "S",
+      "Warrier",
+      "S Warrier"
+    ],
+    "teams": [
+      "Gujarat Titans",
+      "Kolkata Knight Riders"
+    ],
+    "seasons": [
+      "2019",
+      "2020",
+      "2021",
+      "2024"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "sp-fleming",
+    "name": "SP Fleming",
+    "aliases": [
+      "SP Fleming",
+      "SP",
+      "Fleming"
+    ],
+    "teams": [
+      "Chennai Super Kings"
+    ],
+    "seasons": [
+      "2008"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "shahid-afridi",
+    "name": "Shahid Afridi",
+    "aliases": [
+      "Shahid Afridi",
+      "Shahid",
+      "Afridi"
+    ],
+    "teams": [
+      "Deccan Chargers"
+    ],
+    "seasons": [
+      "2008"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "ts-mills",
+    "name": "TS Mills",
+    "aliases": [
+      "TS Mills",
+      "TS",
+      "Mills"
+    ],
+    "teams": [
+      "Mumbai Indians",
+      "Royal Challengers Bangalore"
+    ],
+    "seasons": [
+      "2017",
+      "2022"
+    ],
+    "matchCount": 10
+  },
+  {
+    "id": "zeeshan-ansari",
+    "name": "Zeeshan Ansari",
+    "aliases": [
+      "Zeeshan Ansari",
+      "Zeeshan",
+      "Ansari"
+    ],
+    "teams": [
+      "Sunrisers Hyderabad"
+    ],
+    "seasons": [
+      "2025"
+    ],
+    "matchCount": 10
+  }
+]

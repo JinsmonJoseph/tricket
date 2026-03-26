@@ -34,20 +34,17 @@ Return ONLY valid JSON in exactly this format:
 
 Rules:
 - Generate exactly 10 clues.
-- Start with harder clues and gradually become easier.
-- DO NOT include the exact player name in any clue.
-- Keep each clue short and natural.
+- Expand the player name for clues. That is , if the player name is MV Boucher , you should generate clues using Mark Boucher as the name rather than unknonw initials of him. 
+- Start with harder clues (Less ambigous ones ) and gradually become easier.
+- DO NOT include the player's First or Last Name in any clue. ( You can use a letter or count of letters in their first name and last name as part of the clue)
 - Use IPL-relevant facts where possible.
+- Avoid confusion but be tricky at the same time. Cannot use stuff like "This player has only played for CSK' For Dhoni as he also played for RPS.Cross Check facts before generating clues.
 - Use less known ( But factually correct facts) possible.
+- Keep the clues short and nice. 
 - If you have no access to the latest data , make sure to mention the available data ( Example "As of March 17 , 2026 This player plays for X Franchise Name")
 - Confirm the clues are factually correct. THIS IS VERY IMPORTANT !! 
 - Clues should be less opinion based and More Fact Based. ( Avoid stuff like " His IPL career was not succesful" but you can use opinions like "He is well known for his mystery spin bowling/ Game changing perfomance is 2014 final" etc.)
 
-PLAYER DETAILS:
-${JSON.stringify(player, null, 2)}
-
-CUSTOM CLUE INSTRUCTIONS:
-PASTE_YOUR_CLUE_PROMPT_HERE
 `;
 
     const response = await client.responses.create({
